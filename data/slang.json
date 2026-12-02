@@ -1,74 +1,1590 @@
 {
-  "version": 1,
-  "note": "三国杀黑话库（内置层，随包分发）。用户新增/修改写进 dataDir/slang-user.json，同名覆盖这里的条目。kind: nickname=武将别称 meme=梗/外号 jargon=术语 card=牌或装备的简称。",
+  "version": 2,
+  "note": "三国杀黑话库（内置 157 条）。2026-12 合并：原内置 68 条 + 用户库 90 条，新增 89 条，覆盖 1 条。字段 term/kind(nickname·meme·jargon·card)/aliases[]/generals[]/meaning/note/source。",
   "slang": [
-    { "term": "狗货", "kind": "meme", "aliases": ["苟或", "狗或"], "generals": ["荀彧"], "meaning": "荀彧的谐音黑话（xún yù → 狗货），社区里最常用的武将外号之一。", "note": "打字时经常直接写「狗货」，指的是荀彧，不是骂人。" },
-    { "term": "二爷", "kind": "nickname", "aliases": ["关二爷"], "generals": ["关羽"], "meaning": "关羽。", "note": "「二爷」=关羽，别和「三爷」混。" },
-    { "term": "丞相", "kind": "nickname", "generals": ["诸葛亮"], "meaning": "诸葛亮。", "note": "蜀汉丞相；说「丞相」基本都指诸葛亮。" },
-    { "term": "周郎", "kind": "nickname", "generals": ["周瑜"], "meaning": "周瑜。", "note": "「周郎」出自江东周郎，指周瑜。" },
-    { "term": "香香", "kind": "nickname", "generals": ["孙尚香"], "meaning": "孙尚香。", "note": "社区对她的昵称。" },
-    { "term": "老中医", "kind": "nickname", "generals": ["华佗"], "meaning": "华佗。", "note": "因为技能是回血/救人。" },
-    { "term": "毒士", "kind": "nickname", "generals": ["贾诩"], "meaning": "贾诩。", "note": "历史上就是「毒士」。" },
-    { "term": "独眼", "kind": "nickname", "aliases": ["独眼龙"], "generals": ["夏侯惇"], "meaning": "夏侯惇。", "note": "拔矢啖睛的典故。" },
-    { "term": "冢虎", "kind": "nickname", "generals": ["司马懿"], "meaning": "司马懿。", "note": "与卧龙、凤雏、幼麟并称。" },
-    { "term": "奉先", "kind": "nickname", "generals": ["吕布"], "meaning": "吕布，字奉先。", "note": "叫「奉先」一般指吕布。" },
-    { "term": "三姓家奴", "kind": "meme", "generals": ["吕布"], "meaning": "吕布的贬称（丁原、董卓、王允）。", "note": "对局里用来损吕布玩家，不是武将名。" },
-    { "term": "大耳", "kind": "meme", "aliases": ["大耳贼"], "generals": ["刘备"], "meaning": "刘备。", "note": "「大耳贼」是骂刘备的梗。" },
-    { "term": "曹瞒", "kind": "nickname", "generals": ["曹操"], "meaning": "曹操（本名曹瞒）。", "note": "老玩家习惯叫「曹瞒」。" },
-    { "term": "阿斗", "kind": "nickname", "generals": ["刘禅"], "meaning": "刘禅。", "note": "小名阿斗，也用来形容「扶不起」。" },
-    { "term": "小霸王", "kind": "nickname", "generals": ["孙策"], "meaning": "孙策。", "note": "江东小霸王。" },
-    { "term": "辽神", "kind": "nickname", "generals": ["张辽"], "meaning": "张辽。", "note": "「辽神」是玩家对他的爱称，张辽突袭很强。" },
-    { "term": "枪神", "kind": "nickname", "generals": ["童渊"], "meaning": "童渊。", "note": "百鸟朝凤枪，赵云的师父。" },
-    { "term": "神吕", "kind": "nickname", "generals": ["神吕布"], "meaning": "神吕布。", "note": "「神」字头的简称习惯：神吕、神曹、神郭。" },
-    { "term": "界权", "kind": "nickname", "generals": ["界孙权"], "meaning": "界孙权。", "note": "「界」字头武将的简称习惯：界权、界香、界乔。" },
-    { "term": "云妹", "kind": "meme", "generals": ["赵云"], "meaning": "赵云。", "note": "因为立绘偏清秀，社区叫他「云妹」。" },
-    { "term": "乐不思蜀", "kind": "card", "aliases": ["乐", "乐不", "乐牌"], "meaning": "延时锦囊：判定区里，判定不为红桃则跳过出牌阶段。", "note": "口语「贴个乐」= 把乐不思蜀放进判定区。" },
-    { "term": "无中生有", "kind": "card", "aliases": ["无中"], "meaning": "锦囊：摸两张牌。", "note": "「无中」是最高频的黑话之一。" },
-    { "term": "过河拆桥", "kind": "card", "aliases": ["过拆", "拆桥"], "meaning": "锦囊：弃置目标一张牌（手牌或装备）。" },
-    { "term": "顺手牵羊", "kind": "card", "aliases": ["顺手"], "meaning": "锦囊：获得距离 1 内一名角色的一张牌。" },
-    { "term": "借刀杀人", "kind": "card", "aliases": ["借刀"], "meaning": "锦囊：令有武器的角色对其攻击范围内一名角色出杀，否则给你武器。" },
-    { "term": "五谷丰登", "kind": "card", "aliases": ["五谷"], "meaning": "锦囊：亮出等同人数牌，每名角色依次拿一张。" },
-    { "term": "桃园结义", "kind": "card", "aliases": ["桃园"], "meaning": "锦囊：所有角色回复 1 点体力。" },
-    { "term": "万箭齐发", "kind": "card", "aliases": ["万箭"], "meaning": "锦囊：所有其他角色需打出闪，否则受 1 点伤害。" },
-    { "term": "南蛮入侵", "kind": "card", "aliases": ["南蛮"], "meaning": "锦囊：所有其他角色需打出杀，否则受 1 点伤害。" },
-    { "term": "无懈可击", "kind": "card", "aliases": ["无懈"], "meaning": "锦囊：抵消一张锦囊牌的效果。" },
-    { "term": "兵粮寸断", "kind": "card", "aliases": ["兵粮"], "meaning": "延时锦囊：判定不为梅花则跳过摸牌阶段。" },
-    { "term": "铁索连环", "kind": "card", "aliases": ["铁索"], "meaning": "锦囊：横置/重置角色，属性伤害在横置角色间传导。" },
-    { "term": "闪电", "kind": "card", "aliases": ["电"], "meaning": "延时锦囊：判定为黑桃 2~9 时受 3 点雷电伤害。", "note": "赌狗牌，判定过了就是白给。" },
-    { "term": "杀闪桃", "kind": "jargon", "meaning": "基本牌三件套：杀、闪、桃。", "note": "「手上有没有杀闪桃」= 这轮能不能打、能不能扛。" },
-    { "term": "酒杀", "kind": "jargon", "meaning": "本回合先使用【酒】，再出【杀】造成 2 点伤害。", "note": "又名「酒杀」，收人头常用。" },
-    { "term": "八卦阵", "kind": "card", "aliases": ["八卦"], "meaning": "防具：需要出闪时先判定，红色视为出闪。" },
-    { "term": "白银狮子", "kind": "card", "aliases": ["狮子"], "meaning": "防具：受到伤害时，若伤害大于 1 则只受 1 点。", "note": "所以大伤害打白银狮子是浪费，要先用青釭剑或小伤害磨。" },
-    { "term": "仁王盾", "kind": "card", "aliases": ["仁王"], "meaning": "防具：黑色【杀】对你无效。" },
-    { "term": "藤甲", "kind": "card", "meaning": "防具：普通杀、南蛮、万箭无效；受到火焰伤害 +1。", "note": "怕火攻、火杀。" },
-    { "term": "寒冰剑", "kind": "card", "aliases": ["寒冰"], "meaning": "武器：出杀造成伤害时可防止伤害，改为弃置目标两张牌。" },
-    { "term": "贯石斧", "kind": "card", "aliases": ["贯石"], "meaning": "武器：出的杀被闪避时可弃两张牌强制命中。" },
-    { "term": "丈八蛇矛", "kind": "card", "aliases": ["丈八"], "meaning": "武器：可将两张手牌当【杀】使用。" },
-    { "term": "方天画戟", "kind": "card", "aliases": ["方天"], "meaning": "武器：使用最后一张手牌【杀】时可多指定两个目标。" },
-    { "term": "青龙偃月刀", "kind": "card", "aliases": ["龙刀"], "meaning": "武器：杀被闪避后可再对同一目标出杀。" },
-    { "term": "麒麟弓", "kind": "card", "aliases": ["麒麟"], "meaning": "武器：杀造成伤害时可弃置目标一匹马。" },
-    { "term": "苟", "kind": "jargon", "aliases": ["苟住", "苟活"], "meaning": "猥琐发育、保命为主，不主动开团。", "note": "「先苟住」= 这轮别浪。" },
-    { "term": "跳反", "kind": "jargon", "meaning": "身份局里反贼公开跳出来打主公。", "note": "「他跳反了」= 已经明着当反贼打。" },
-    { "term": "跳忠", "kind": "jargon", "meaning": "忠臣公开护主公、打反贼。" },
-    { "term": "反水", "kind": "jargon", "meaning": "背叛本方阵营（国战、身份局里常见）。" },
-    { "term": "开团", "kind": "jargon", "meaning": "主动发起集火/团战。", "note": "内奸残局前开团容易把自己搭进去。" },
-    { "term": "摸牌白", "kind": "jargon", "meaning": "摸牌阶段没有额外收益、靠裸摸的武将。" },
-    { "term": "四血白板", "kind": "jargon", "meaning": "4 点体力但技能很弱或没有实用技能的武将。", "note": "「白板」= 没技能。" },
-    { "term": "过牌", "kind": "jargon", "meaning": "通过技能或牌堆滤牌，提升手牌质量。", "note": "「过牌量」常用来评价武将强度。" },
-    { "term": "空手", "kind": "jargon", "meaning": "手牌打空，防御为零，很容易被集火。" },
-    { "term": "托管", "kind": "jargon", "meaning": "挂机交给系统代打。", "note": "托管会被扣收益，关键回合一定要取消。" },
-    { "term": "拼点", "kind": "jargon", "meaning": "双方各亮一张手牌比点数，大者赢。" },
-    { "term": "觉醒", "kind": "jargon", "meaning": "满足条件后触发觉醒技，通常减 1 点体力上限并强化。", "note": "觉醒后体力上限变低，血线要重新算。" },
-    { "term": "主公技", "kind": "jargon", "meaning": "只有身份为主公时才能发动的技能。" },
-    { "term": "限定技", "kind": "jargon", "meaning": "一局只能发动一次的技能。" },
-    { "term": "锁定技", "kind": "jargon", "meaning": "满足条件必须发动、不能选择不发的技能。" },
-    { "term": "判定", "kind": "jargon", "meaning": "亮出牌堆顶一张牌，按其花色点数结算。" },
-    { "term": "距离", "kind": "jargon", "meaning": "按座位算的间隔，受 ±1 马影响。", "note": "「距离 2」= 中间隔一个人。" },
-    { "term": "攻击范围", "kind": "jargon", "meaning": "由武器决定的能杀到的距离。", "note": "没武器时攻击范围是 1。" },
-    { "term": "残局", "kind": "jargon", "meaning": "场上人数少、牌少的收尾阶段。" },
-    { "term": "一波流", "kind": "jargon", "meaning": "靠一轮爆发直接结束对局。" },
-    { "term": "内奸赢法", "kind": "jargon", "meaning": "反贼全部阵亡后，主公阵亡且自己存活即内奸获胜。", "note": "所以内奸的正确节奏是「先清反贼，再杀主公」。" },
-    { "term": "斗地主", "kind": "jargon", "meaning": "3 人模式：1 地主 vs 2 农民。" },
-    { "term": "国战", "kind": "jargon", "meaning": "双将、暗将模式，同势力协作。" }
+    {
+      "term": "狗货",
+      "kind": "meme",
+      "aliases": [
+        "苟或",
+        "狗或"
+      ],
+      "generals": [
+        "荀彧"
+      ],
+      "meaning": "荀彧的谐音黑话（xún yù → 狗货），社区里最常用的武将外号之一。",
+      "note": "打字时经常直接写「狗货」，指的是荀彧，不是骂人。"
+    },
+    {
+      "term": "二爷",
+      "kind": "nickname",
+      "aliases": [
+        "关二爷"
+      ],
+      "generals": [
+        "关羽"
+      ],
+      "meaning": "关羽。",
+      "note": "「二爷」=关羽，别和「三爷」混。"
+    },
+    {
+      "term": "丞相",
+      "kind": "nickname",
+      "generals": [
+        "诸葛亮"
+      ],
+      "meaning": "诸葛亮。",
+      "note": "蜀汉丞相；说「丞相」基本都指诸葛亮。"
+    },
+    {
+      "term": "周郎",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "势周瑜"
+      ],
+      "meaning": "势周瑜，有时候也用来调侃周处。",
+      "note": "「周郎」出自江东周郎，指周瑜。",
+      "source": "editor"
+    },
+    {
+      "term": "香香",
+      "kind": "nickname",
+      "generals": [
+        "孙尚香"
+      ],
+      "meaning": "孙尚香。",
+      "note": "社区对她的昵称。"
+    },
+    {
+      "term": "老中医",
+      "kind": "nickname",
+      "generals": [
+        "华佗"
+      ],
+      "meaning": "华佗。",
+      "note": "因为技能是回血/救人。"
+    },
+    {
+      "term": "毒士",
+      "kind": "nickname",
+      "generals": [
+        "贾诩"
+      ],
+      "meaning": "贾诩。",
+      "note": "历史上就是「毒士」。"
+    },
+    {
+      "term": "独眼",
+      "kind": "nickname",
+      "aliases": [
+        "独眼龙"
+      ],
+      "generals": [
+        "夏侯惇"
+      ],
+      "meaning": "夏侯惇。",
+      "note": "拔矢啖睛的典故。"
+    },
+    {
+      "term": "冢虎",
+      "kind": "nickname",
+      "generals": [
+        "司马懿"
+      ],
+      "meaning": "司马懿。",
+      "note": "与卧龙、凤雏、幼麟并称。"
+    },
+    {
+      "term": "奉先",
+      "kind": "nickname",
+      "generals": [
+        "吕布"
+      ],
+      "meaning": "吕布，字奉先。",
+      "note": "叫「奉先」一般指吕布。"
+    },
+    {
+      "term": "三姓家奴",
+      "kind": "meme",
+      "generals": [
+        "吕布"
+      ],
+      "meaning": "吕布的贬称（丁原、董卓、王允）。",
+      "note": "对局里用来损吕布玩家，不是武将名。"
+    },
+    {
+      "term": "大耳",
+      "kind": "meme",
+      "aliases": [
+        "大耳贼"
+      ],
+      "generals": [
+        "刘备"
+      ],
+      "meaning": "刘备。",
+      "note": "「大耳贼」是骂刘备的梗。"
+    },
+    {
+      "term": "曹瞒",
+      "kind": "nickname",
+      "generals": [
+        "曹操"
+      ],
+      "meaning": "曹操（本名曹瞒）。",
+      "note": "老玩家习惯叫「曹瞒」。"
+    },
+    {
+      "term": "阿斗",
+      "kind": "nickname",
+      "generals": [
+        "刘禅"
+      ],
+      "meaning": "刘禅。",
+      "note": "小名阿斗，也用来形容「扶不起」。"
+    },
+    {
+      "term": "小霸王",
+      "kind": "nickname",
+      "generals": [
+        "孙策"
+      ],
+      "meaning": "孙策。",
+      "note": "江东小霸王。"
+    },
+    {
+      "term": "辽神",
+      "kind": "nickname",
+      "generals": [
+        "张辽"
+      ],
+      "meaning": "张辽。",
+      "note": "「辽神」是玩家对他的爱称，张辽突袭很强。"
+    },
+    {
+      "term": "枪神",
+      "kind": "nickname",
+      "generals": [
+        "童渊"
+      ],
+      "meaning": "童渊。",
+      "note": "百鸟朝凤枪，赵云的师父。"
+    },
+    {
+      "term": "神吕",
+      "kind": "nickname",
+      "generals": [
+        "神吕布"
+      ],
+      "meaning": "神吕布。",
+      "note": "「神」字头的简称习惯：神吕、神曹、神郭。"
+    },
+    {
+      "term": "界权",
+      "kind": "nickname",
+      "generals": [
+        "界孙权"
+      ],
+      "meaning": "界孙权。",
+      "note": "「界」字头武将的简称习惯：界权、界香、界乔。"
+    },
+    {
+      "term": "云妹",
+      "kind": "meme",
+      "generals": [
+        "赵云"
+      ],
+      "meaning": "赵云。",
+      "note": "因为立绘偏清秀，社区叫他「云妹」。"
+    },
+    {
+      "term": "乐不思蜀",
+      "kind": "card",
+      "aliases": [
+        "乐",
+        "乐不",
+        "乐牌"
+      ],
+      "meaning": "延时锦囊：判定区里，判定不为红桃则跳过出牌阶段。",
+      "note": "口语「贴个乐」= 把乐不思蜀放进判定区。"
+    },
+    {
+      "term": "无中生有",
+      "kind": "card",
+      "aliases": [
+        "无中"
+      ],
+      "meaning": "锦囊：摸两张牌。",
+      "note": "「无中」是最高频的黑话之一。"
+    },
+    {
+      "term": "过河拆桥",
+      "kind": "card",
+      "aliases": [
+        "过拆",
+        "拆桥"
+      ],
+      "meaning": "锦囊：弃置目标一张牌（手牌或装备）。"
+    },
+    {
+      "term": "顺手牵羊",
+      "kind": "card",
+      "aliases": [
+        "顺手"
+      ],
+      "meaning": "锦囊：获得距离 1 内一名角色的一张牌。"
+    },
+    {
+      "term": "借刀杀人",
+      "kind": "card",
+      "aliases": [
+        "借刀"
+      ],
+      "meaning": "锦囊：令有武器的角色对其攻击范围内一名角色出杀，否则给你武器。"
+    },
+    {
+      "term": "五谷丰登",
+      "kind": "card",
+      "aliases": [
+        "五谷"
+      ],
+      "meaning": "锦囊：亮出等同人数牌，每名角色依次拿一张。"
+    },
+    {
+      "term": "桃园结义",
+      "kind": "card",
+      "aliases": [
+        "桃园"
+      ],
+      "meaning": "锦囊：所有角色回复 1 点体力。"
+    },
+    {
+      "term": "万箭齐发",
+      "kind": "card",
+      "aliases": [
+        "万箭"
+      ],
+      "meaning": "锦囊：所有其他角色需打出闪，否则受 1 点伤害。"
+    },
+    {
+      "term": "南蛮入侵",
+      "kind": "card",
+      "aliases": [
+        "南蛮"
+      ],
+      "meaning": "锦囊：所有其他角色需打出杀，否则受 1 点伤害。"
+    },
+    {
+      "term": "无懈可击",
+      "kind": "card",
+      "aliases": [
+        "无懈"
+      ],
+      "meaning": "锦囊：抵消一张锦囊牌的效果。"
+    },
+    {
+      "term": "兵粮寸断",
+      "kind": "card",
+      "aliases": [
+        "兵粮"
+      ],
+      "meaning": "延时锦囊：判定不为梅花则跳过摸牌阶段。"
+    },
+    {
+      "term": "铁索连环",
+      "kind": "card",
+      "aliases": [
+        "铁索"
+      ],
+      "meaning": "锦囊：横置/重置角色，属性伤害在横置角色间传导。"
+    },
+    {
+      "term": "闪电",
+      "kind": "card",
+      "aliases": [
+        "电"
+      ],
+      "meaning": "延时锦囊：判定为黑桃 2~9 时受 3 点雷电伤害。",
+      "note": "赌狗牌，判定过了就是白给。"
+    },
+    {
+      "term": "杀闪桃",
+      "kind": "jargon",
+      "meaning": "基本牌三件套：杀、闪、桃。",
+      "note": "「手上有没有杀闪桃」= 这轮能不能打、能不能扛。"
+    },
+    {
+      "term": "酒杀",
+      "kind": "jargon",
+      "meaning": "本回合先使用【酒】，再出【杀】造成 2 点伤害。",
+      "note": "又名「酒杀」，收人头常用。"
+    },
+    {
+      "term": "八卦阵",
+      "kind": "card",
+      "aliases": [
+        "八卦"
+      ],
+      "meaning": "防具：需要出闪时先判定，红色视为出闪。"
+    },
+    {
+      "term": "白银狮子",
+      "kind": "card",
+      "aliases": [
+        "狮子"
+      ],
+      "meaning": "防具：受到伤害时，若伤害大于 1 则只受 1 点。",
+      "note": "所以大伤害打白银狮子是浪费，要先用青釭剑或小伤害磨。"
+    },
+    {
+      "term": "仁王盾",
+      "kind": "card",
+      "aliases": [
+        "仁王"
+      ],
+      "meaning": "防具：黑色【杀】对你无效。"
+    },
+    {
+      "term": "藤甲",
+      "kind": "card",
+      "meaning": "防具：普通杀、南蛮、万箭无效；受到火焰伤害 +1。",
+      "note": "怕火攻、火杀。"
+    },
+    {
+      "term": "寒冰剑",
+      "kind": "card",
+      "aliases": [
+        "寒冰"
+      ],
+      "meaning": "武器：出杀造成伤害时可防止伤害，改为弃置目标两张牌。"
+    },
+    {
+      "term": "贯石斧",
+      "kind": "card",
+      "aliases": [
+        "贯石"
+      ],
+      "meaning": "武器：出的杀被闪避时可弃两张牌强制命中。"
+    },
+    {
+      "term": "丈八蛇矛",
+      "kind": "card",
+      "aliases": [
+        "丈八"
+      ],
+      "meaning": "武器：可将两张手牌当【杀】使用。"
+    },
+    {
+      "term": "方天画戟",
+      "kind": "card",
+      "aliases": [
+        "方天"
+      ],
+      "meaning": "武器：使用最后一张手牌【杀】时可多指定两个目标。"
+    },
+    {
+      "term": "青龙偃月刀",
+      "kind": "card",
+      "aliases": [
+        "龙刀"
+      ],
+      "meaning": "武器：杀被闪避后可再对同一目标出杀。"
+    },
+    {
+      "term": "麒麟弓",
+      "kind": "card",
+      "aliases": [
+        "麒麟"
+      ],
+      "meaning": "武器：杀造成伤害时可弃置目标一匹马。"
+    },
+    {
+      "term": "苟",
+      "kind": "jargon",
+      "aliases": [
+        "苟住",
+        "苟活"
+      ],
+      "meaning": "猥琐发育、保命为主，不主动开团。",
+      "note": "「先苟住」= 这轮别浪。"
+    },
+    {
+      "term": "跳反",
+      "kind": "jargon",
+      "meaning": "身份局里反贼公开跳出来打主公。",
+      "note": "「他跳反了」= 已经明着当反贼打。"
+    },
+    {
+      "term": "跳忠",
+      "kind": "jargon",
+      "meaning": "忠臣公开护主公、打反贼。"
+    },
+    {
+      "term": "反水",
+      "kind": "jargon",
+      "meaning": "背叛本方阵营（国战、身份局里常见）。"
+    },
+    {
+      "term": "开团",
+      "kind": "jargon",
+      "meaning": "主动发起集火/团战。",
+      "note": "内奸残局前开团容易把自己搭进去。"
+    },
+    {
+      "term": "摸牌白",
+      "kind": "jargon",
+      "meaning": "摸牌阶段没有额外收益、靠裸摸的武将。"
+    },
+    {
+      "term": "四血白板",
+      "kind": "jargon",
+      "meaning": "4 点体力但技能很弱或没有实用技能的武将。",
+      "note": "「白板」= 没技能。"
+    },
+    {
+      "term": "过牌",
+      "kind": "jargon",
+      "meaning": "通过技能或牌堆滤牌，提升手牌质量。",
+      "note": "「过牌量」常用来评价武将强度。"
+    },
+    {
+      "term": "空手",
+      "kind": "jargon",
+      "meaning": "手牌打空，防御为零，很容易被集火。"
+    },
+    {
+      "term": "托管",
+      "kind": "jargon",
+      "meaning": "挂机交给系统代打。",
+      "note": "托管会被扣收益，关键回合一定要取消。"
+    },
+    {
+      "term": "拼点",
+      "kind": "jargon",
+      "meaning": "双方各亮一张手牌比点数，大者赢。"
+    },
+    {
+      "term": "觉醒",
+      "kind": "jargon",
+      "meaning": "满足条件后触发觉醒技，通常减 1 点体力上限并强化。",
+      "note": "觉醒后体力上限变低，血线要重新算。"
+    },
+    {
+      "term": "主公技",
+      "kind": "jargon",
+      "meaning": "只有身份为主公时才能发动的技能。"
+    },
+    {
+      "term": "限定技",
+      "kind": "jargon",
+      "meaning": "一局只能发动一次的技能。"
+    },
+    {
+      "term": "锁定技",
+      "kind": "jargon",
+      "meaning": "满足条件必须发动、不能选择不发的技能。"
+    },
+    {
+      "term": "判定",
+      "kind": "jargon",
+      "meaning": "亮出牌堆顶一张牌，按其花色点数结算。"
+    },
+    {
+      "term": "距离",
+      "kind": "jargon",
+      "meaning": "按座位算的间隔，受 ±1 马影响。",
+      "note": "「距离 2」= 中间隔一个人。"
+    },
+    {
+      "term": "攻击范围",
+      "kind": "jargon",
+      "meaning": "由武器决定的能杀到的距离。",
+      "note": "没武器时攻击范围是 1。"
+    },
+    {
+      "term": "残局",
+      "kind": "jargon",
+      "meaning": "场上人数少、牌少的收尾阶段。"
+    },
+    {
+      "term": "一波流",
+      "kind": "jargon",
+      "meaning": "靠一轮爆发直接结束对局。"
+    },
+    {
+      "term": "内奸赢法",
+      "kind": "jargon",
+      "meaning": "反贼全部阵亡后，主公阵亡且自己存活即内奸获胜。",
+      "note": "所以内奸的正确节奏是「先清反贼，再杀主公」。"
+    },
+    {
+      "term": "斗地主",
+      "kind": "jargon",
+      "meaning": "3 人模式：1 地主 vs 2 农民。"
+    },
+    {
+      "term": "国战",
+      "kind": "jargon",
+      "meaning": "双将、暗将模式，同势力协作。"
+    },
+    {
+      "term": "13妹",
+      "kind": "nickname",
+      "aliases": [
+        "十三妹"
+      ],
+      "generals": [
+        "张星彩"
+      ],
+      "meaning": "张星彩的别称。她枪舞要判定，判到K（就是13点）最亏，玩家吐槽这个，就叫她13妹。",
+      "note": "弹幕说13妹/十三妹指张星彩；常说\"又判到13了\"就是枪舞判了K。",
+      "source": "pet"
+    },
+    {
+      "term": "23451",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "沙摩柯"
+      ],
+      "meaning": "沙摩柯技能需要按顺序上攻击距离为2、3、4、5、1的武器，能达到最大过牌15张；故又称“23451，蛮王震五溪；12345，蛮王二百五”。",
+      "source": "editor"
+    },
+    {
+      "term": "白马",
+      "kind": "nickname",
+      "aliases": [
+        "白马将军",
+        "麴义"
+      ],
+      "generals": [
+        "麴义",
+        "界麴义",
+        "公孙瓒"
+      ],
+      "meaning": "玩家嘴里「白马」指麴义（骄姿加伤那位）。历史上真正号称白马义从的是公孙瓒，麴义是把白马打掉的人。",
+      "note": "弹幕说「白马直接过打两血」都是指麴义；谈史实时别把公孙瓒和麴义弄混。",
+      "source": "pet"
+    },
+    {
+      "term": "白心火龙果",
+      "kind": "jargon",
+      "aliases": [
+        "星魏延"
+      ],
+      "generals": [
+        "星魏延"
+      ],
+      "meaning": "势魏延为红皮火龙果，星魏延又称白星火龙果",
+      "source": "editor"
+    },
+    {
+      "term": "宝珠四区",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "神马超",
+        "势赵云",
+        "骥张辽",
+        "笮融"
+      ],
+      "meaning": "类似于四区兄弟，指宝珠兑换武将里偏弱的四个：神马超，势赵云，骥张辽，笮融。",
+      "source": "editor"
+    },
+    {
+      "term": "保留",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "一人一小建的衍生梗，因为其经常留着无懈可击不打，被别人称作保留我的无懈可击吧，此外还有保留闪，保留桃，保留我的嘉宾证。",
+      "source": "editor"
+    },
+    {
+      "term": "本质农民",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "神姜维"
+      ],
+      "meaning": "指武将在斗地主做农名时强度很高，而做地主一般，一般在翻车时的别称，如神姜维",
+      "source": "editor"
+    },
+    {
+      "term": "布兰德家族",
+      "kind": "meme",
+      "aliases": [
+        "布兰德",
+        "不烂的"
+      ],
+      "generals": [
+        "张恭",
+        "曹髦",
+        "势魏延",
+        "关银屏"
+      ],
+      "meaning": "「不烂的」谐音。技牢师（绝对技术）打牛马局斗地主时爱说「这武将不烂的」，语速一快就成了布兰德；后来那批分低但真能用的将统称布兰德家族，族长张恭，圣女关银屏，曹髦、势魏延也算一家的。",
+      "note": "「技牢师推荐的布兰德家族，分低牛马但是能用」——夸那种看着弱实则不亏的将",
+      "source": "pet"
+    },
+    {
+      "term": "打蛟王",
+      "kind": "nickname",
+      "aliases": [
+        "蛟王"
+      ],
+      "generals": [
+        "周处"
+      ],
+      "meaning": "周处，取周处除三害里下水斩蛟那段，所以叫「打蛟王」。",
+      "note": "弹幕说「打蛟王」就是在说对面/场上那个周处。",
+      "source": "pet"
+    },
+    {
+      "term": "大宝",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "界徐盛"
+      ],
+      "meaning": "大宝是界徐盛的别称，因为界徐盛第一次进盒子，官方叫做稀世珍宝，故称大宝；此外普通徐盛被称作小宝。",
+      "source": "editor"
+    },
+    {
+      "term": "大肥鱼",
+      "kind": "jargon",
+      "aliases": [
+        "肥鱼",
+        "大飞鱼"
+      ],
+      "generals": [],
+      "meaning": "直播里蹲在画面边上的那只鲸鱼桌宠，不是武将也不是牌。",
+      "note": "弹幕说「肥鱼玩」「大肥鱼开挂」时是在调侃这只桌宠，不是在说牌局里的东西。",
+      "source": "pet"
+    },
+    {
+      "term": "灯丝",
+      "kind": "meme",
+      "aliases": [
+        "等死"
+      ],
+      "generals": [],
+      "meaning": "「等死」的谐音，说局面已经救不回来了。",
+      "note": "弹幕看到必输局时刷，接梗时可以顺着认命。",
+      "source": "pet"
+    },
+    {
+      "term": "二锅头",
+      "kind": "nickname",
+      "aliases": [
+        "二郭头"
+      ],
+      "generals": [
+        "神郭嘉"
+      ],
+      "meaning": "神郭嘉「慧识」摸到 2 坛酒的叫法（谐音\"二郭头\"）。同系列：3 坛牛栏三、4 坛威四忌、5 坛五粮液。",
+      "note": "摸 2 坛，常被刷成\"被做局了\"。",
+      "source": "editor"
+    },
+    {
+      "term": "发育",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "慢慢攒牌、养血量和大牌，拖到后期再发力。斗地主里农民两边都想发育，节奏一慢就被地主摁死。",
+      "note": "说某人不肯交牌、一直摸牌养手牌时用；「双发育」指两边都在养，等于送节奏。",
+      "source": "pet"
+    },
+    {
+      "term": "反馈",
+      "kind": "jargon",
+      "aliases": [
+        "拿反馈"
+      ],
+      "generals": [
+        "司马懿"
+      ],
+      "meaning": "司马懿的技能：受到伤害后拿走伤害来源一张牌。也用来形容「谁打他他就还手、越打越穷」的武将。",
+      "note": "说某人挨打会还手、打他吃亏时用，比如「打钟会就是给他送反馈」。",
+      "source": "pet"
+    },
+    {
+      "term": "公孙康",
+      "kind": "nickname",
+      "aliases": [
+        "小红帽"
+      ],
+      "generals": [
+        "公孙康"
+      ],
+      "meaning": "公孙康，因为头像／立绘头顶一顶红帽子，被叫小红帽。",
+      "note": "弹幕说「这不玩小红帽啊」就是在问要不要选公孙康。",
+      "source": "pet"
+    },
+    {
+      "term": "龟壳",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "缩着防守、苟着不打，一堆牌堆在身上打不动。",
+      "note": "形容对面挂了防具或纯防守打法，砍半天不掉血时用。",
+      "source": "pet"
+    },
+    {
+      "term": "虎啸",
+      "kind": "nickname",
+      "aliases": [
+        "观银屏",
+        "关银屏"
+      ],
+      "generals": [
+        "关银屏"
+      ],
+      "meaning": "关银屏（常被误写成观银屏）的技能名；弹幕说「虎啸」就是指这位武将/她的这个技能。",
+      "note": "弹幕提「曹婴加虎啸」这类组合时，虎啸指关银屏那边的技能，不是新梗。",
+      "source": "pet"
+    },
+    {
+      "term": "火龙果",
+      "kind": "nickname",
+      "aliases": [
+        "势魏延"
+      ],
+      "generals": [
+        "势魏延"
+      ],
+      "meaning": "势魏延外形酷似火龙果，也可以叫红血魔。",
+      "source": "editor"
+    },
+    {
+      "term": "加伤",
+      "kind": "jargon",
+      "aliases": [
+        "加伤害"
+      ],
+      "generals": [
+        "麴义",
+        "界徐盛"
+      ],
+      "meaning": "让一次伤害多打 1 点的效果，破军、骄姿、酒这类都算。",
+      "note": "弹幕说「破军加伤」「卡骄姿」时就是这个意思；白马过牌打两血也是它。",
+      "source": "pet"
+    },
+    {
+      "term": "奸雄",
+      "kind": "nickname",
+      "aliases": [
+        "奸雄小伙"
+      ],
+      "generals": [
+        "曹操",
+        "界曹操"
+      ],
+      "meaning": "曹操的技能，受到伤害后可以获得对你造成伤害的那张牌，挨打反而攒牌。",
+      "note": "在奇技场里当奇技抓；弹幕里喊「奸雄小伙」就是在推这个。",
+      "source": "pet"
+    },
+    {
+      "term": "姜大哥",
+      "kind": "jargon",
+      "aliases": [
+        "神姜"
+      ],
+      "generals": [
+        "神姜维"
+      ],
+      "meaning": "神姜维强度很高，被戏称为姜大哥",
+      "source": "editor"
+    },
+    {
+      "term": "节命",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "荀彧"
+      ],
+      "meaning": "荀彧的技能：自己受到1点伤害后，可以让一名角色把手牌摸到体力上限（最多五张）。",
+      "note": "弹幕说「节命」一般是在说荀彧，或者在算这一下挨伤害能不能白补一轮牌。",
+      "source": "pet"
+    },
+    {
+      "term": "界徐盛",
+      "kind": "nickname",
+      "aliases": [
+        "大宝"
+      ],
+      "generals": [
+        "界徐盛"
+      ],
+      "meaning": "界徐盛的口头外号。界徐盛首次上线时是「稀世珍宝」奖励武将，所以被叫成「大宝」；标徐盛叫小宝。",
+      "note": "弹幕刷「这不选大宝」「大宝不断杀」「龙胆大宝」，都是在说界徐盛。",
+      "source": "pet"
+    },
+    {
+      "term": "巨贾",
+      "kind": "jargon",
+      "aliases": [
+        "巨骨"
+      ],
+      "generals": [
+        "糜竺"
+      ],
+      "meaning": "糜竺的锁定技：手牌上限加X，开局多摸X张，X是他的体力上限（3血就是上限+3、开局多摸3张）。",
+      "note": "弹幕说「我选巨贾」就是在说选糜竺；问对面也选巨贾怎么办，就是两边起手都肥。",
+      "source": "pet"
+    },
+    {
+      "term": "军八",
+      "kind": "jargon",
+      "aliases": [
+        "军争八人"
+      ],
+      "generals": [],
+      "meaning": "军争篇八人身份场，和标八、国战、斗地主并列的模式叫法。",
+      "note": "「军八里卧龙就是烧条王」这种句子里用。",
+      "source": "pet"
+    },
+    {
+      "term": "苦肉",
+      "kind": "nickname",
+      "aliases": [
+        "苦肉计",
+        "苦肉黄盖"
+      ],
+      "generals": [
+        "黄盖"
+      ],
+      "meaning": "黄盖的爆发技：出牌阶段失去1点体力，然后摸两张牌。拿命换牌，血越少越能一波带走，所以常被当阴间组合的核心。",
+      "note": "说某将「带苦肉」就是奇技/连动里有这一手；「苦肉神赵」指神赵云配苦肉，一回合反复卖血摸牌。",
+      "source": "pet"
+    },
+    {
+      "term": "牢沙",
+      "kind": "jargon",
+      "aliases": [
+        "牢詹"
+      ],
+      "generals": [
+        "沙摩柯"
+      ],
+      "meaning": "曾经很强，但随着环境变化有些老武将越来越弱，故冠与牢武将的称号，牢沙指沙摩柯，牢詹指诸葛瞻等",
+      "source": "editor"
+    },
+    {
+      "term": "老宝",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "谋黄忠"
+      ],
+      "meaning": "谋黄忠人称老宝，因为其原画为老年形象，技能伤害高，和大宝界徐盛一样为菜刀将，故称老宝。",
+      "source": "editor"
+    },
+    {
+      "term": "履带",
+      "kind": "nickname",
+      "aliases": [
+        "吕岱"
+      ],
+      "generals": [
+        "吕岱"
+      ],
+      "meaning": "吕岱的谐音外号。",
+      "note": "弹幕拿吕岱和别的将比强度时用，接梗顺着履带的方向玩。",
+      "source": "pet"
+    },
+    {
+      "term": "卖血",
+      "kind": "jargon",
+      "aliases": [
+        "卖血流"
+      ],
+      "generals": [
+        "黄盖",
+        "钟会",
+        "沮授"
+      ],
+      "meaning": "拿体力当资源，掉血换牌换收益的打法。",
+      "note": "说某武将「能卖血」「卖血有说法」，就是指他掉血能赚东西，别怕挨打。",
+      "source": "pet"
+    },
+    {
+      "term": "摸牌",
+      "kind": "jargon",
+      "aliases": [
+        "摸"
+      ],
+      "generals": [],
+      "meaning": "从牌堆抓牌进手牌，回合开始默认摸两张；说「给队友摸牌」就是帮队友补牌。",
+      "note": "「摸牌阶段」「摸两张」「给队友摸牌」都指这个。",
+      "source": "pet"
+    },
+    {
+      "term": "那舅",
+      "kind": "nickname",
+      "aliases": [
+        "武警",
+        "那酒"
+      ],
+      "generals": [
+        "吴景"
+      ],
+      "meaning": "指吴景，孙策的舅舅；念起来像「武警」，语音转写也常写成那兰/武警。",
+      "note": "「那舅」＝吴景，跟「那男（孙策）」是配套的。",
+      "source": "pet"
+    },
+    {
+      "term": "那男",
+      "kind": "nickname",
+      "aliases": [
+        "辣个男人",
+        "那兰"
+      ],
+      "generals": [
+        "孙策"
+      ],
+      "meaning": "指孙策；语音转写常写成「那兰」。",
+      "note": "弹幕说「那男」就是孙策，带调侃口气。",
+      "source": "pet"
+    },
+    {
+      "term": "奶龙",
+      "kind": "jargon",
+      "aliases": [
+        "友诸葛",
+        "奶废"
+      ],
+      "generals": [
+        "友诸葛亮"
+      ],
+      "meaning": "友诸葛亮别称奶龙",
+      "source": "editor"
+    },
+    {
+      "term": "尿分叉",
+      "kind": "jargon",
+      "aliases": [
+        "尿分岔"
+      ],
+      "generals": [],
+      "meaning": "一张杀同时打两个目标，攻击被分到两边，像分叉。",
+      "note": "形容太史慈天义、方天画戟这类一刀多目标的场面，带调侃。",
+      "source": "pet"
+    },
+    {
+      "term": "牛栏三",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "神郭嘉"
+      ],
+      "meaning": "神郭嘉「慧识」摸到 3 张牌的叫法。同一系列里 2 张是二锅头，4 张威四忌，5 张五粮液。",
+      "note": "摸三是最常见的正常发挥，弹幕刷得反而少。",
+      "source": "editor"
+    },
+    {
+      "term": "牛马",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "强度低、打不出作用的武将，偶尔也指队友。说白了就是场上的干活的。",
+      "note": "「这将是牛马」「牛马将留着快乐局」",
+      "source": "pet"
+    },
+    {
+      "term": "牛马禁将法",
+      "kind": "jargon",
+      "aliases": [
+        "禁将法",
+        "牛马禁将"
+      ],
+      "generals": [],
+      "meaning": "绝对技术开发的一套斗地主禁将方案：把强将禁掉，只放一堆「比较强的弱将」（牛马）出来，匹配到的对手也都是牛马，靠熟悉度对拼。",
+      "note": "斗地主选将/禁将阶段；问「为什么不用牛马禁将法」＝问你为什么不主动把自己降到牛马池里打。",
+      "source": "pet"
+    },
+    {
+      "term": "农者",
+      "kind": "nickname",
+      "aliases": [
+        "势邓艾"
+      ],
+      "generals": [
+        "势邓艾"
+      ],
+      "meaning": "势邓艾语音里有句农者，别称农者",
+      "source": "editor"
+    },
+    {
+      "term": "牌堆",
+      "kind": "jargon",
+      "aliases": [
+        "野狗牌堆",
+        "狗牌堆"
+      ],
+      "generals": [],
+      "meaning": "摸牌的那一叠，也用来吐槽运气：摸到烂牌就怪牌堆。",
+      "note": "「牌堆发力了」「野狗牌堆」都是在骂手气，别当牌名。",
+      "source": "pet"
+    },
+    {
+      "term": "强袭马超",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "马超"
+      ],
+      "meaning": "「强袭」是一个技能名（妙计斗地主里能随机到），不是马超的外号。",
+      "note": "弹幕说「强袭马超」＝马超配强袭这个技能，走纯冲脸打法，不是叫他外号。",
+      "source": "pet"
+    },
+    {
+      "term": "区王",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "周处"
+      ],
+      "meaning": "由于周处的技能不能主动上武器，经常被加一马卡到死，故戏称周处为区王",
+      "source": "editor"
+    },
+    {
+      "term": "全爹",
+      "kind": "jargon",
+      "aliases": [
+        "昭爹"
+      ],
+      "generals": [
+        "界全琮"
+      ],
+      "meaning": "主播一人一小建的衍生梗，因为一人一小建经常使用强力武将打不过界全琮，如界孙权，文鸯等，故冠与爹系武将的称号，此外还有昭爹指司马昭",
+      "source": "editor"
+    },
+    {
+      "term": "散谣",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "马谡"
+      ],
+      "meaning": "马谡的技能名。弹幕里说「散谣布兰德」就是把马谡归进布兰德家族（分低但能用）。",
+      "note": "有人提散谣或者选马谡时用。",
+      "source": "pet"
+    },
+    {
+      "term": "沙废过牌",
+      "kind": "jargon",
+      "aliases": [
+        "沙废牌堆"
+      ],
+      "generals": [
+        "沙摩柯"
+      ],
+      "meaning": "沙摩柯在游戏里有着不小的过牌，但过到的牌经常没用，过一把牌丢一把牌，常用于调侃大过牌武将在摸一大把牌发现全是烂牌的情况",
+      "source": "editor"
+    },
+    {
+      "term": "烧条",
+      "kind": "meme",
+      "aliases": [
+        "烧条王",
+        "认真思考"
+      ],
+      "generals": [
+        "卧龙诸葛"
+      ],
+      "meaning": "拖着出牌读条不点、故意耗满时间的行为，目的常是磨对手耐心或拖到对方失误。",
+      "note": "看到有人半天不点就吐槽「又在烧条」。卧龙诸葛因为八阵判定、火计看破随时能变牌，每次 AOE/锦囊都有提示，成了烧条代表，戏称「烧条王」。",
+      "source": "pet"
+    },
+    {
+      "term": "神笨",
+      "kind": "nickname",
+      "aliases": [
+        "神孙笨"
+      ],
+      "generals": [
+        "神孙策"
+      ],
+      "meaning": "神孙策的谐音别称，带调侃意味。",
+      "note": "弹幕里半开玩笑地喊神孙策，损他笨。",
+      "source": "pet"
+    },
+    {
+      "term": "神厕",
+      "kind": "nickname",
+      "aliases": [
+        "神厕",
+        "厕所孙策"
+      ],
+      "generals": [
+        "神孙策"
+      ],
+      "meaning": "神孙策的谐音别称（厕≈策），弹幕里打「神厕」就是说他。",
+      "note": "聊阴间武将、奇技组合时出现；跟「激昂/魂姿」这类孙策系技能一起提。",
+      "source": "pet"
+    },
+    {
+      "term": "石头人",
+      "kind": "nickname",
+      "aliases": [
+        "十头人",
+        "十常侍"
+      ],
+      "generals": [
+        "十常侍"
+      ],
+      "meaning": "十常侍（十头人）的谐音叫法，指这个多血多命、砍不死很肉的武将。",
+      "note": "弹幕说「放石头人进来玩」就是说十常侍，别真去理解成英雄联盟的墨菲特。",
+      "source": "pet"
+    },
+    {
+      "term": "势魏延=吕布（原画梗）",
+      "kind": "meme",
+      "aliases": [
+        "火龙果",
+        "红血魔"
+      ],
+      "generals": [
+        "势魏延",
+        "吕布"
+      ],
+      "meaning": "势魏延的使命技「忠傲」失败（获得困奋）后，原画看上去长得像吕布，所以被玩家调侃成吕布。",
+      "note": "有人把势魏延叫吕布、说「开局变成吕布」时指的是这个原画梗，不是技能像。",
+      "source": "pet"
+    },
+    {
+      "term": "手杀",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "手机三国杀，就是移动版。和「新杀」（新三国杀）「OL」「国战」区分开来说的。",
+      "note": "「手杀太素了」「手杀这版武将」——指移动版这个版本",
+      "source": "pet"
+    },
+    {
+      "term": "寿衣",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [],
+      "meaning": "藤甲的别称，穿上后火攻火杀直接重伤，玩家调侃成「寿衣」。",
+      "note": "看谁挂藤甲、或者劝人别穿藤甲时说「寿衣上身」。",
+      "source": "pet"
+    },
+    {
+      "term": "刷武将",
+      "kind": "jargon",
+      "aliases": [
+        "刷将",
+        "刷新武将"
+      ],
+      "generals": [],
+      "meaning": "用换将卡（或免费次数）刷新候选武将池，换一批可选的将。",
+      "note": "选将阶段说「继续刷武将」＝再刷一批候选；「刷将」也常用。",
+      "source": "pet"
+    },
+    {
+      "term": "水形态/火形态",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "势周瑜"
+      ],
+      "meaning": "势周瑜开完大招可以自选两种形态，火形态伤害高，水形态摸牌多",
+      "source": "editor"
+    },
+    {
+      "term": "撕咬",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "势魏延"
+      ],
+      "meaning": "撕咬指菜刀将疯狂出杀把人打死",
+      "source": "editor"
+    },
+    {
+      "term": "四害",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "郭嘉",
+        "曹冲",
+        "张春华",
+        "王异",
+        "孙策"
+      ],
+      "meaning": "斗地主里那批「不动白」的农民武将——别人不打他、他就不动，等于白板，选出来专门坑队友。公认代表是郭嘉、曹冲、张春华、王异（也有把孙策算进去的）。",
+      "note": "农民选将时吐槽用：「又选个四害」「这局俩四害，地主随便打」。反过来说「有进攻能力就不是四害」＝会主动出手就不算坑。新版也有拿神甘宁、界徐盛、谋黄忠、马均来调侃的说法。",
+      "source": "pet"
+    },
+    {
+      "term": "四区兄弟",
+      "kind": "jargon",
+      "aliases": [
+        "四区"
+      ],
+      "generals": [
+        "诸葛瞻",
+        "沙摩柯",
+        "界钟会",
+        "曹纯"
+      ],
+      "meaning": "三国杀当前版本平民玩家常用的四个武将，因为强度过时，故戏称四区，指：诸葛瞻，沙摩柯，界钟会，曹纯",
+      "source": "editor"
+    },
+    {
+      "term": "四阴",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "势魏延",
+        "势邓艾",
+        "势周瑜",
+        "神姜维"
+      ],
+      "meaning": "三国杀当前版本最阴间的四个武将：势魏延、势邓艾、势周瑜，神姜维。",
+      "source": "editor"
+    },
+    {
+      "term": "甜肉",
+      "kind": "meme",
+      "aliases": [
+        "甜肉真乃神技"
+      ],
+      "generals": [],
+      "meaning": "「苦肉」的谐音调侃，指掉血摸牌那个技能。",
+      "note": "直播间看到有人带苦肉掉血摸牌时刷，语气是夸里带损。",
+      "source": "pet"
+    },
+    {
+      "term": "陀螺王",
+      "kind": "meme",
+      "aliases": [],
+      "generals": [],
+      "meaning": "指被打得毫无还手之力的那种情况／那个武将，被人抽着转。",
+      "note": "「陀螺王」通用说法，形容被对面抽得还不了手（不是特指某个武将）；「把自己抽赢了」是它的反讽用法。",
+      "source": "pet"
+    },
+    {
+      "term": "玩水",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "弹幕里捡到的说法，暂时没核实具体指什么（知道的话欢迎在编辑页补一句）。",
+      "source": "harvest"
+    },
+    {
+      "term": "玩水/玩火",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "势周瑜"
+      ],
+      "meaning": "势周瑜有两个形态，火形态和水形态，故势周瑜两种玩法分别称为玩水/玩火，水形态大过牌，火形态高伤害。",
+      "source": "editor"
+    },
+    {
+      "term": "往烈",
+      "kind": "jargon",
+      "aliases": [
+        "网裂",
+        "网烈"
+      ],
+      "generals": [
+        "势陈到"
+      ],
+      "meaning": "势陈到的技能：出牌阶段开始时选一张手牌，此阶段用它无距离限制且不可被响应，但结算后本阶段不能再对别人出牌。",
+      "note": "语音/弹幕常听成「网裂」。要点是这张牌当最后一手用，别拿来开杀。",
+      "source": "pet"
+    },
+    {
+      "term": "威四忌",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "神郭嘉"
+      ],
+      "meaning": "神郭嘉「慧识」摸到 4 张牌的叫法。同一系列里 2 张是二锅头，3 张牛栏三，5 张五粮液。",
+      "note": "摸四已经算运气不错了。",
+      "source": "editor"
+    },
+    {
+      "term": "味精",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "「卫境」技能的谐音，弹幕说「味精黄忠」＝黄忠配卫境。",
+      "note": "刷「味精黄忠」就是在说黄忠配卫境这个技能，属于谐音写法。",
+      "source": "pet"
+    },
+    {
+      "term": "胃炎",
+      "kind": "nickname",
+      "aliases": [
+        "魏延"
+      ],
+      "generals": [
+        "魏延",
+        "界魏延"
+      ],
+      "meaning": "魏延的谐音外号。",
+      "note": "弹幕说「胃炎」就是魏延；提「续航」时正好双关。界魏延火攻自己磨农民也是常见梗。",
+      "source": "pet"
+    },
+    {
+      "term": "无影步",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "神鲁肃"
+      ],
+      "meaning": "一人一小建的衍生梗，在斗地主时农名神鲁肃可以把地主换到二号位，但有一次一人一小建玩农名神鲁肃开局换位置点了两次技能，导致地主又变回了一号位，被网友调侃为神鲁肃发动无影步。",
+      "source": "editor"
+    },
+    {
+      "term": "五粮液",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "神郭嘉"
+      ],
+      "meaning": "神郭嘉「慧识」摸到 5 坛酒的叫法，这个系列的天花板。同系列：2 坛二锅头、3 坛牛栏三、4 坛威四忌。",
+      "note": "摸 5 坛，弹幕一般用来喊欧（\"狗运摸五\"）。",
+      "source": "editor"
+    },
+    {
+      "term": "小道",
+      "kind": "jargon",
+      "aliases": [
+        "走小道"
+      ],
+      "generals": [],
+      "meaning": "走小道就是认输、退出这局；常用来劝人「别打了直接投」。",
+      "note": "局面崩了、被克死了，弹幕会说「小道吧」。带点调侃。",
+      "source": "pet"
+    },
+    {
+      "term": "小虎",
+      "kind": "nickname",
+      "aliases": [
+        "大虎"
+      ],
+      "generals": [
+        "孙鲁育",
+        "孙鲁班"
+      ],
+      "meaning": "小虎指孙鲁育（孙权的女儿），她姐姐孙鲁班叫大虎。",
+      "note": "说“小虎逮人”“小虎这模式强”就是在讲孙鲁育。",
+      "source": "pet"
+    },
+    {
+      "term": "小鸡",
+      "kind": "nickname",
+      "aliases": [
+        "枭姬",
+        "香香技能"
+      ],
+      "generals": [
+        "孙尚香",
+        "界孙尚香"
+      ],
+      "meaning": "「枭姬」的谐音叫法，孙尚香那手掉装备摸牌的技能。",
+      "note": "弹幕说「赵云带的小鸡」就是说他配了枭姬；和「小鸡」别混成动物。",
+      "source": "pet"
+    },
+    {
+      "term": "小鸟",
+      "kind": "nickname",
+      "aliases": [
+        "文小鸟"
+      ],
+      "generals": [
+        "文鸯"
+      ],
+      "meaning": "文鸯的别称。鸯本来就是鸟名，玩家喊小了就成了「小鸟」，不是谐音。",
+      "note": "弹幕里「小鸟完咯」「这把我小鸟」都是文鸯",
+      "source": "pet"
+    },
+    {
+      "term": "辛姐",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "势辛宪英"
+      ],
+      "meaning": "辛姐是势辛宪英的别称，因为其强大的辅助能力而被玩家称为辛姐",
+      "source": "editor"
+    },
+    {
+      "term": "新能源",
+      "kind": "nickname",
+      "aliases": [
+        "新能源武将",
+        "充电宝",
+        "新能源神将",
+        "势太",
+        "绿太"
+      ],
+      "generals": [
+        "势太史慈"
+      ],
+      "meaning": "势太史慈的别称。他有一整套「标记」设定：已有标记数、可获得标记数、标记上限，游戏里就用一根绿色电池电量条来画——绿电池配上电量条，跟他一比就像新能源汽车，所以玩家叫他新能源/新能源神将。玩法上战烈一回合攒「烈」像充电，出牌阶段结束一口气放出去像放电。",
+      "note": "别称还有势太、绿太；说他「在充电」= 场上【杀】在进弃牌堆、他在攒烈；「放电」= 移掉所有烈打那一张无次数限制的【杀】。",
+      "source": "pet"
+    },
+    {
+      "term": "新杀",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "新三国杀，另一个版本，武将与数值跟移动版不完全一样，别把两边的技能混着讲。",
+      "note": "「玩多了新杀」「新杀这武将改过」——指新三国杀这个版本",
+      "source": "pet"
+    },
+    {
+      "term": "旋风",
+      "kind": "jargon",
+      "aliases": [
+        "旋风曹纯"
+      ],
+      "generals": [
+        "凌统"
+      ],
+      "meaning": "凌统的技能：弃牌阶段弃过至少两张牌，或失去装备区的牌后，可以依次弃置其他角色共至多两张牌。",
+      "note": "弹幕说「旋风曹纯」「借凌统的旋风」，就是指曹纯配上凌统那条旋风，靠弃牌拆人。",
+      "source": "pet"
+    },
+    {
+      "term": "雪豹",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "曹纯"
+      ],
+      "meaning": "曹纯的别称，弹幕里用「雪豹」代指他。",
+      "note": "嫌曹纯慢热、没输出时弹幕会说「雪豹太废」。",
+      "source": "pet"
+    },
+    {
+      "term": "杨仪定律",
+      "kind": "meme",
+      "aliases": [],
+      "generals": [
+        "杨仪"
+      ],
+      "meaning": "只要杨仪在场上，场上必定有一个智障。",
+      "note": "看到杨仪登场或者队友操作离谱时刷，半自嘲半吐槽。",
+      "source": "pet"
+    },
+    {
+      "term": "一人一小建",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "B站三国杀主播，有很多出圈的梗，如全爹，吴柯，无影步，昭爹，保留我的无懈可击等",
+      "source": "editor"
+    },
+    {
+      "term": "阴间",
+      "kind": "meme",
+      "aliases": [],
+      "generals": [],
+      "meaning": "武将强度离谱到不讲道理，打起来像被开挂；也用来形容这种阴间将扎堆的环境。",
+      "note": "看到势魏延、势邓艾、势周瑜、神姜维这类就吐槽「太阴间了」；「阴间将」「阴间榜」是一套。",
+      "source": "pet"
+    },
+    {
+      "term": "雨中吕布",
+      "kind": "nickname",
+      "aliases": [],
+      "generals": [
+        "势魏延"
+      ],
+      "meaning": "势魏延使命技失败后解锁的形态，外形酷似在雨中的吕布",
+      "source": "editor"
+    },
+    {
+      "term": "诈降",
+      "kind": "jargon",
+      "aliases": [
+        "苦肉诈降"
+      ],
+      "generals": [
+        "界黄盖",
+        "黄盖"
+      ],
+      "meaning": "界黄盖的技能，配苦肉一套：苦肉掉1血摸三张，诈降接红杀无距离无次数。",
+      "note": "说「苦肉诈降」指界黄盖的爆发套，血量当燃料。",
+      "source": "pet"
+    },
+    {
+      "term": "贞烈",
+      "kind": "jargon",
+      "aliases": [
+        "贞烈"
+      ],
+      "generals": [
+        "王异",
+        "界王异"
+      ],
+      "meaning": "王异的技能：成为别人牌的目标时，弃他一张牌令这张牌对你无效。",
+      "note": "弹幕说「贞烈防御拉满」「贞烈还挡不住」都是指这个；配节命、清河这种能续的组合最常见。",
+      "source": "pet"
+    },
+    {
+      "term": "制衡",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [
+        "孙权",
+        "界孙权"
+      ],
+      "meaning": "孙权的技能：弃掉任意张牌，然后摸同样多的牌。",
+      "note": "弹幕常说「制衡换一手」「制衡白班」，是在说赌运气换牌；农民局有些人觉得不如硬防。",
+      "source": "pet"
+    },
+    {
+      "term": "钟会",
+      "kind": "nickname",
+      "aliases": [
+        "蹲坑王"
+      ],
+      "generals": [
+        "界钟会"
+      ],
+      "meaning": "界钟会。蹲着慢慢攒标记，发育慢但抗揍，所以叫蹲坑王。",
+      "note": "弹幕说「蹲坑王应该随便养他吧」＝对面是界钟会，前期可以放着不管。",
+      "source": "pet"
+    },
+    {
+      "term": "走小道",
+      "kind": "jargon",
+      "aliases": [],
+      "generals": [],
+      "meaning": "打不过就认输退局、跑路。",
+      "note": "弹幕看局势要崩时说「走小道吧」，调侃干脆别打了。",
+      "source": "pet"
+    },
+    {
+      "term": "AK",
+      "kind": "card",
+      "aliases": [
+        "ak",
+        "连弩",
+        "诸葛连弩"
+      ],
+      "generals": [],
+      "meaning": "诸葛连弩，武器，出杀无次数限制，被叫「AK」。",
+      "source": "pet",
+      "note": "弹幕说「掏个AK你不就炸了吗」＝对面上了连弩，一波杀穿；也有人说「ak一挂」。"
+    },
+    {
+      "term": "ak的主人",
+      "kind": "meme",
+      "aliases": [],
+      "generals": [],
+      "meaning": "指一些大过牌武将拿到诸葛连弩后非常强，可以一直杀，比如界沮授、留赞、友徐庶、关羽、鲍三娘等",
+      "source": "editor"
+    }
   ]
 }
