@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "note": "三国杀武将技能库（内置 171 位）。2026-12 合并：原内置 32 位 + 用户库 140 条，新增 139 位，覆盖 1 位。字段 name/alias/kingdom/hp/skills[{name,text}]/play/counter/source；play 是打法提示，缺的条目只代表还没人写。",
+  "note": "三国杀武将技能库（内置 171 位）。2026-12 合并：原内置 32 位 + 用户库 140 条，新增 139 位，覆盖 1 位。字段 name/alias/kingdom/hp/skills[{name,text}]/play/counter/source；play 是打法提示，缺的条目只代表还没人写。；打法补全 1 条。",
   "generals": [
     {
       "name": "曹操",
@@ -557,7 +557,9 @@
           "text": "当一名角色受到伤害后，若你与其距离1以内，你可以选择一项令其执行之：1.从牌堆中获得一张【杀】；2.将一张手牌交给另一名角色，然后摸两张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%B2%8D%E4%BF%A1"
+      "source": "web https://wiki.biligame.com/msgs/%E9%B2%8D%E4%BF%A1",
+      "play": "募讨先把对手的杀收走，受伤后毅谋把牌给身边的人换收益，贴脸打很舒服。",
+      "playAuto": true
     },
     {
       "name": "卞夫人",
@@ -590,7 +592,9 @@
           "text": "当你死亡时，你可以令一名其他角色（杀死你的角色除外）摸三张牌并回复1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%AD%A5%E7%BB%83%E5%B8%88"
+      "source": "web https://wiki.biligame.com/msgs/%E6%AD%A5%E7%BB%83%E5%B8%88",
+      "play": "安恤拉平队友手牌、顺手偷对手一张，死了还能追忆让队友摸三张，纯辅助。",
+      "playAuto": true
     },
     {
       "name": "曹冲",
@@ -606,7 +610,9 @@
           "text": "当一名其他角色处于濒死状态时，若你有手牌，你可以翻面并将所有手牌交给该角色，然后令该角色回复1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E5%86%B2"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E5%86%B2",
+      "play": "受伤触发称象把伤害换成牌，手牌留着发动仁心救濒死队友，抗压位。",
+      "playAuto": true
     },
     {
       "name": "曹髦",
@@ -655,7 +661,9 @@
           "text": "锁定技，结束阶段，你随机观看一名其他角色的X张手牌（X为全场手牌数最小的角色的手牌数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E5%A9%B4"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E5%A9%B4",
+      "play": "先用伏间看对手手牌，再用凌人猜类型，猜准了这刀更疼，典型进攻将。",
+      "playAuto": true
     },
     {
       "name": "曹植",
@@ -671,7 +679,9 @@
           "text": "①当你需要使用【酒】时，若你的武将牌正面朝上，你可以翻面，视为使用一张【酒】； ②当你受到伤害后，若你的武将牌背面朝上且于受到此伤害时也背面朝上，你可以翻面。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E6%A4%8D"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9B%B9%E6%A4%8D",
+      "play": "落英专捡梅花弃牌，酒诗翻面当酒用，攒够一波翻回正面打爆发。",
+      "playAuto": true
     },
     {
       "name": "陈武董袭",
@@ -691,7 +701,9 @@
           "text": "出牌阶段限一次，你可以横置一名其他角色副将的武将牌，然后横置你副将的武将牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%99%88%E6%AD%A6%E8%91%A3%E8%A2%AD"
+      "source": "web https://wiki.biligame.com/msgs/%E9%99%88%E6%AD%A6%E8%91%A3%E8%A2%AD",
+      "play": "毅烈开出次数上限，再用奋命、断绁横置对手，靠铁索传导把伤害放大。",
+      "playAuto": true
     },
     {
       "name": "程昱",
@@ -707,7 +719,9 @@
           "text": "当你受到伤害后，若你的手牌数：【小于X】你可以将手牌摸至X张（至多摸至五）；【大于X】你可以弃置至少X+1张手牌，对伤害来源造成1点伤害（X为伤害来源的手牌数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%A8%8B%E6%98%B1"
+      "source": "web https://wiki.biligame.com/msgs/%E7%A8%8B%E6%98%B1",
+      "play": "设伏封掉对手的关键牌（杀、无懈、桃），贲育补手牌，控场型。",
+      "playAuto": true
     },
     {
       "name": "崔芙",
@@ -723,7 +737,9 @@
           "text": "锁定技，①游戏开始时，你选择本局形象并获得对应形象的“褽装”【桂殿/东郊/绣阁】；②当你不因摸牌而获得牌时，“明置”之；③你的明置手牌被其他角色选择时不可见。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%B4%94%E8%8A%99"
+      "source": "web https://wiki.biligame.com/msgs/%E5%B4%94%E8%8A%99",
+      "play": "每轮开始裁裘看牌堆顶拿牌，靠牌量压人，前期弱、中后期滚起来很强。",
+      "playAuto": true
     },
     {
       "name": "崔琰",
@@ -739,7 +755,9 @@
           "text": "出牌阶段限一次，你可以弃置一张手牌并选择一名角色，然后你进行一次判定，若结果为：黑色，其摸三张牌；红色，其可以移动场上的一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%B4%94%E7%90%B0"
+      "source": "web https://wiki.biligame.com/msgs/%E5%B4%94%E7%90%B0",
+      "play": "雅俊每回合多摸一张，把本回合拿到的牌换给对手，稳定过牌流。",
+      "playAuto": true
     },
     {
       "name": "邓芝",
@@ -755,7 +773,9 @@
           "text": "弃牌阶段开始时，若你的手牌数大于1，你可以展示所有手牌，令一名其他角色交给你一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%82%93%E8%8A%9D"
+      "source": "web https://wiki.biligame.com/msgs/%E9%82%93%E8%8A%9D",
+      "play": "急盟先拿对手一张牌再还牌搞乱牌型，率言把多余手牌换成对手的牌。",
+      "playAuto": true
     },
     {
       "name": "丁原",
@@ -767,7 +787,9 @@
           "text": "出牌阶段限一次，你可以观看一名其他角色的手牌。若其中有【杀】，则其对你依次使用这些【杀】（当你受到因此使用的【杀】造成的伤害后，你摸一张牌），否则你弃置其一张牌并可以令其从牌堆中获得一张【杀】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E4%B8%81%E5%8E%9F"
+      "source": "web https://wiki.biligame.com/msgs/%E4%B8%81%E5%8E%9F",
+      "play": "备诛专挑手里杀多的角色，逼他拿自己的杀砍自己，很阴但有效。",
+      "playAuto": true
     },
     {
       "name": "董昭",
@@ -783,7 +805,9 @@
           "text": "岀牌阶段限一次，你可以选择一名与你势力不同且距离大于1的角色并弃置X张手牌（X为你计算与其的距离-1），令本回合你计算与其的距离视为1，然后你对其造成1点伤害。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%91%A3%E6%98%AD"
+      "source": "web https://wiki.biligame.com/msgs/%E8%91%A3%E6%98%AD",
+      "play": "劝进把牌交给本阶段吃过伤害的角色换军令，凿运弃牌拉开与远位的距离，辅助控场。",
+      "playAuto": true
     },
     {
       "name": "董卓",
@@ -811,7 +835,9 @@
           "text": "摸牌阶段，若你的体力值为1或你没有手牌，你可以改为获得每名其他角色区域里的一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%91%A3%E5%8D%93"
+      "source": "web https://wiki.biligame.com/msgs/%E8%91%A3%E5%8D%93",
+      "play": "8 血靠酒池当酒、横征抢牌正面碾，崩坏每回合掉上限所以要速推，别拖。",
+      "playAuto": true
     },
     {
       "name": "伏完",
@@ -844,7 +870,9 @@
           "text": "准备阶段，你可以弃置所有手牌，若你以此法弃置的手牌数不小于你的体力值，你回复1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%94%98%E5%A4%AB%E4%BA%BA"
+      "source": "web https://wiki.biligame.com/msgs/%E7%94%98%E5%A4%AB%E4%BA%BA",
+      "play": "智诫看对手手牌破关键牌，淑慎回血就给队友摸两张，标准奶位。",
+      "playAuto": true
     },
     {
       "name": "高览",
@@ -860,7 +888,9 @@
           "text": "当你使用【杀】指定一名角色为目标时，或当你成为其他角色使用【杀】的目标时，若你与其体力值相等，你可以摸一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%AB%98%E8%A7%88"
+      "source": "web https://wiki.biligame.com/msgs/%E9%AB%98%E8%A7%88",
+      "play": "峻攻把牌或血换成额外的杀（不计次数、无距离），进攻很猛。",
+      "playAuto": true
     },
     {
       "name": "公孙康",
@@ -876,7 +906,9 @@
           "text": "①当你造成/受到伤害后，若受伤角色/伤害来源没有“讨灭”标记，你可以移去场上的“讨灭”标记，令其获得1个“讨灭”标记；②当你对有“讨灭”标记的角色造成伤害时，你选择一项：【1】令此伤害+1；【2】获得其区域内的一张牌，并可以将此牌交给另一名角色；【3】依次执行前两项，然后移去其“讨灭”标记且本次伤害不会令其获得“讨灭”标记。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%85%AC%E5%AD%99%E5%BA%B7"
+      "source": "web https://wiki.biligame.com/msgs/%E5%85%AC%E5%AD%99%E5%BA%B7",
+      "play": "据辽把别人与你的距离拉远，讨灭蹭自己的伤害标记，偏防守。",
+      "playAuto": true
     },
     {
       "name": "关银屏",
@@ -909,7 +941,9 @@
           "text": "出牌阶段结束时，若你本阶段使用过的牌数不小于你的体力值，你可以摸两张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%83%AD%E6%B7%AE"
+      "source": "web https://wiki.biligame.com/msgs/%E9%83%AD%E6%B7%AE",
+      "play": "把牌打到剩体力张数，精策就能补两张，越打越有牌。",
+      "playAuto": true
     },
     {
       "name": "韩当",
@@ -925,7 +959,9 @@
           "text": "限定技，出牌阶段，你可以选择一名角色，令所有攻击范围内含有其的角色依次选择一项：1.弃置一张武器牌；2.令其摸一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%9F%A9%E5%BD%93"
+      "source": "web https://wiki.biligame.com/msgs/%E9%9F%A9%E5%BD%93",
+      "play": "弓骑弃一张牌换无限射程，配解烦打全场，远程消耗型。",
+      "playAuto": true
     },
     {
       "name": "皇甫嵩",
@@ -962,7 +998,9 @@
           "text": "当你死亡时，杀死你的角色弃置装备区里的所有牌并失去1点体力，然后你可以令一名其他角色获得技能“残韵”，且该角色可以弃置场上的一张♣️牌，若其如此做，其获得技能“绝响”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%B5%87%E5%BA%B7"
+      "source": "web https://wiki.biligame.com/msgs/%E5%B5%87%E5%BA%B7",
+      "play": "清弦拆对手装备、搅判定，死了绝响还能反咬一口，恶心人的控场。",
+      "playAuto": true
     },
     {
       "name": "贾充",
@@ -978,7 +1016,9 @@
           "text": "弃牌阶段结束时，若你于本回合内失去的牌数大于等于4，你可以选择一项：1.回复1点体力；2.弃置一名角色至多两张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B4%BE%E5%85%85"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B4%BE%E5%85%85",
+      "play": "悖逆逼对手分牌，定法在自己失牌多了以后回血，稳。",
+      "playAuto": true
     },
     {
       "name": "界曹休",
@@ -994,7 +1034,9 @@
           "text": "每回合限一次，当你对其他角色造成伤害时，你可以令其选择一项：1.弃置X张手牌（X为4减去你计算与其的距离，且至少为1）；2.令此伤害+1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E6%9B%B9%E4%BC%91"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E6%9B%B9%E4%BC%91",
+      "play": "千驹负责贴身，倾袭打中就让对手弃牌，压制手牌型。",
+      "playAuto": true
     },
     {
       "name": "界邓艾",
@@ -1010,7 +1052,9 @@
           "text": "觉醒技，准备阶段，若“田”的数量不小于3，你减1点体力上限，然后获得技能“急袭”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%82%93%E8%89%BE"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%82%93%E8%89%BE",
+      "play": "回合外失牌就屯田，攒到三张觉醒，急袭开始偷牌，后期强。",
+      "playAuto": true
     },
     {
       "name": "界公孙瓒",
@@ -1030,7 +1074,9 @@
           "text": "当你登场时，你可以视为使用一张普通【杀】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E5%85%AC%E5%AD%99%E7%93%92"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E5%85%AC%E5%AD%99%E7%93%92",
+      "play": "义从调距离，趫猛用黑杀拆装备，骁袭登场补一刀，机动型。",
+      "playAuto": true
     },
     {
       "name": "界黄盖",
@@ -1059,7 +1105,9 @@
       ],
       "source": "web https://wiki.biligame.com/sgs/%E7%95%8C%E6%B2%AE%E6%8E%88",
       "kingdom": "群",
-      "hp": 2
+      "hp": 2,
+      "play": "渐营靠同花色连打滚牌，矢北吃第一下伤害回血，2 血但很能苟。",
+      "playAuto": true
     },
     {
       "name": "界马岱",
@@ -1075,7 +1123,9 @@
           "text": "准备阶段，你可以进行一次判定，若如此做，你令一名距离为1的其他角色本回合不能使用或打出与判定结果颜色相同的牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%A9%AC%E5%B2%B1"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%A9%AC%E5%B2%B1",
+      "play": "马术贴上，潜袭判定成功后封住对手出牌，专治核心。",
+      "playAuto": true
     },
     {
       "name": "界王异",
@@ -1091,7 +1141,9 @@
           "text": "结束阶段，你可以摸至多X张牌（X为你已损失的体力值），然后可以将等量的手牌交给其他角色。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E7%8E%8B%E5%BC%82"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E7%8E%8B%E5%BC%82",
+      "play": "贞烈弃血硬顶关键伤害，秘计补牌，标准防御位。",
+      "playAuto": true
     },
     {
       "name": "界徐盛",
@@ -1103,7 +1155,9 @@
           "text": "①当你使用【杀】指定一名角色为目标后，你可以将该角色的至多X张牌置于其武将牌上（X为该角色的体力值），然后当前回合结束时，其获得武将牌上的牌； ②当你使用【杀】对手牌数与装备区里的牌数均不大于你的目标角色造成伤害时，此伤害+1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E5%BE%90%E7%9B%9B"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E5%BE%90%E7%9B%9B",
+      "play": "破军把对手的牌压到武将牌上，打乱节奏，进攻压制型。",
+      "playAuto": true
     },
     {
       "name": "界严颜",
@@ -1132,7 +1186,9 @@
           "text": "结束阶段，你可以交给一名其他角色一张牌，令其选择一项：1.选择一张手牌和一张装备区里的牌，然后弃置其余的牌；2.令你摸三张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E4%BA%8E%E7%A6%81"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E4%BA%8E%E7%A6%81",
+      "play": "节钺把废牌塞给对手做选择，逼他弃牌或掉血，稳定消耗。",
+      "playAuto": true
     },
     {
       "name": "界赵云",
@@ -1169,7 +1225,9 @@
           "text": "出牌阶段限一次，你可以移去一张“权”，令一名角色摸X张牌（X为“权”的数量且至多为7），然后若该角色的手牌数大于你，你对其造成1点伤害。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%92%9F%E4%BC%9A"
+      "source": "web https://wiki.biligame.com/msgs/%E7%95%8C%E9%92%9F%E4%BC%9A",
+      "play": "权计攒权，自立觉醒，排异把权换成摸牌给队友，中后期爆发。",
+      "playAuto": true
     },
     {
       "name": "界周妃",
@@ -1219,7 +1277,9 @@
           "text": "一名角色的结束阶段，若该角色没有手牌，你可以移去一张“粮”，令其摸两张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E4%B8%B0"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E4%B8%B0",
+      "play": "屯储多摸两张存粮，队友空手时输粮补牌，资源型。",
+      "playAuto": true
     },
     {
       "name": "李傕",
@@ -1235,7 +1295,9 @@
           "text": "出牌阶段限一次，当你使用的普通锦囊牌结算结算后进入弃牌堆时，你可以减1点体力上限，获得之。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E5%82%95"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E5%82%95",
+      "play": "狼袭每回合白嫖 0~2 点随机伤害，亦算用体力上限换锦囊回收，赌运气。",
+      "playAuto": true
     },
     {
       "name": "李儒",
@@ -1255,7 +1317,9 @@
           "text": "限定技，出牌阶段，你可以令所有其他角色依次选择一项：1.弃置X张牌（X为该角色装备区里的牌数且至少为1）；2.受到1点火焰伤害。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E5%84%92"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E5%84%92",
+      "play": "灭计把锦囊扩成双目标，绝策补刀空手，焚城一波清场。",
+      "playAuto": true
     },
     {
       "name": "李通",
@@ -1267,7 +1331,9 @@
           "text": "①当你受到1点伤害后，你可以将一张牌置于你的武将牌上，称为“锋”； ②准备阶段，你移去所有的“锋”，摸2X张牌，然后你本回合的出牌阶段使用【‘‘‘杀’’’】的次数上限+X（X为你以此法移去“锋”的数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E9%80%9A"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9D%8E%E9%80%9A",
+      "play": "受伤就攒锋，准备阶段把锋打出去，越挨打越强。",
+      "playAuto": true
     },
     {
       "name": "灵雎",
@@ -1300,7 +1366,9 @@
           "text": "摸牌阶段，你可以多摸X+1张牌（X为你装备区里牌数的一半，向上取整）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%87%8C%E6%93%8D"
+      "source": "web https://wiki.biligame.com/msgs/%E5%87%8C%E6%93%8D",
+      "play": "先把装备堆起来，独进按装备数摸牌，装备越多滚得越快。",
+      "playAuto": true
     },
     {
       "name": "凌统",
@@ -1320,7 +1388,9 @@
           "text": "限定技，出牌阶段，你可以移动场上的至多三张装备牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%87%8C%E7%BB%9F"
+      "source": "web https://wiki.biligame.com/msgs/%E5%87%8C%E7%BB%9F",
+      "play": "旋风弃两张牌拆对手牌，勇进移装备，拆牌控场。",
+      "playAuto": true
     },
     {
       "name": "刘禅",
@@ -1340,7 +1410,9 @@
           "text": "主公技，觉醒技，准备阶段，若你是体力值最小的角色，你加1点体力上限并回复1点体力，然后获得技能“激将”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%88%98%E7%A6%85"
+      "source": "web https://wiki.biligame.com/msgs/%E5%88%98%E7%A6%85",
+      "play": "享乐挡杀，放权把出牌阶段让给强队友，辅助主公位。",
+      "playAuto": true
     },
     {
       "name": "刘焉",
@@ -1356,7 +1428,9 @@
           "text": "①出牌阶段，你可以将一张♦️牌当【乐不思蜀】对自己使用，并回复1点体力； ②若你的判定区里有牌，你对你攻击范围内的其他角色使用牌无距离和次数限制。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%88%98%E7%84%89"
+      "source": "web https://wiki.biligame.com/msgs/%E5%88%98%E7%84%89",
+      "play": "先把基本牌用光，图射靠锦囊装备疯狂过牌，爆发流。",
+      "playAuto": true
     },
     {
       "name": "刘繇",
@@ -1368,7 +1442,9 @@
           "text": "出牌阶段限X次（X为你的体力值），你可以与一名本阶段未选择过的角色拼点，赢的角色使用的下一张【杀】造成的伤害+1。若赢的角色是你，本阶段此技能失效。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E5%88%98%E7%B9%87"
+      "source": "web https://wiki.biligame.com/sgs/%E5%88%98%E7%B9%87",
+      "play": "戡难每回合多次拼点，赢的摸牌、输的掉血，稳定磨。",
+      "playAuto": true
     },
     {
       "name": "留赞",
@@ -1384,7 +1460,9 @@
           "text": "出牌阶段限X次，你可以弃置一张牌，对一名其他角色造成1点伤害（X为本回合置入弃牌堆的牌数除以8，向下取整。若本回合开始时存活角色数小于5，则改为除以4）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E7%95%99%E8%B5%9E"
+      "source": "web https://wiki.biligame.com/sgs/%E7%95%99%E8%B5%9E",
+      "play": "奋音靠花色进弃牌堆摸牌，力激把多余牌直接换成伤害。",
+      "playAuto": true
     },
     {
       "name": "鲁芝",
@@ -1400,7 +1478,9 @@
           "text": "每轮限一次，当你需要使用【杀】或【闪】时，你可以视为使用一张普通【杀】或【闪】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%B2%81%E8%8A%9D"
+      "source": "web https://wiki.biligame.com/msgs/%E9%B2%81%E8%8A%9D",
+      "play": "清忠出牌阶段白摸两张再交换手牌，卫境每轮白给一张杀或闪。",
+      "playAuto": true
     },
     {
       "name": "吕岱",
@@ -1412,7 +1492,9 @@
           "text": "①当你于回合内使用装备牌结算结束后，你可以视为使用一张无次数限制的【杀】； ②当你的装备区里的牌数变化后，若变化后的数量等于你的体力值，你回复1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%90%95%E5%B2%B1"
+      "source": "web https://wiki.biligame.com/msgs/%E5%90%95%E5%B2%B1",
+      "play": "勤国把装备当杀连出，装备越多越猛，纯进攻。",
+      "playAuto": true
     },
     {
       "name": "骆统",
@@ -1441,7 +1523,9 @@
           "text": "出牌阶段限一次，你可以表演一次“水转百戏图”，获得对应的牌，然后你选择一项：1.弃置等量的牌；2.将等量的牌交给一名其他角色。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E9%92%A7"
+      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E9%92%A7",
+      "play": "精械升级防具或连弩，巧思每回合免费得牌，装备流核心。",
+      "playAuto": true
     },
     {
       "name": "马良",
@@ -1465,7 +1549,9 @@
           "text": "当你于回合内使用牌结算结束置入弃牌堆时，你可以将之交给一名其他角色（每种牌名的牌每回合限一次）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E8%89%AF"
+      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E8%89%AF",
+      "play": "自书逼你本回合就把牌用完，应援把牌转给队友，团队过牌。",
+      "playAuto": true
     },
     {
       "name": "马元义",
@@ -1485,7 +1571,9 @@
           "text": "觉醒技，准备阶段，若你的“兵”数不小于X（X为场上势力数），你减1点体力上限并获得技能“兵祸”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E5%85%83%E4%B9%89"
+      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E5%85%83%E4%B9%89",
+      "play": "集兵攒兵，往京对高血角色用兵当杀闪，谋篡觉醒后强化，慢热。",
+      "playAuto": true
     },
     {
       "name": "马云騄",
@@ -1501,7 +1589,9 @@
           "text": "当你于出牌阶段内使用【杀】或者【决斗】指定一名其他角色为唯一目标后，你可以观看其手牌选择一项：【1】摸X张牌；【2】令此牌的基础伤害值+X（X为其♦️手牌数；若你本局游戏杀死过一名其他角色，则改为红色手牌数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E4%BA%91%E9%A8%84"
+      "source": "web https://wiki.biligame.com/msgs/%E9%A9%AC%E4%BA%91%E9%A8%84",
+      "play": "马术贴身，凤魄先看对手手牌再决定这一刀打不打。",
+      "playAuto": true
     },
     {
       "name": "毛玠",
@@ -1517,7 +1607,9 @@
           "text": "准备阶段，你可以选择一名没有“奉”标记的角色，令该角色获得“奉”标记（若场上已有“奉”标记，改为移动给该角色；拥有“奉”标记的角色使用牌无距离限制）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%AF%9B%E7%8E%A0"
+      "source": "web https://wiki.biligame.com/msgs/%E6%AF%9B%E7%8E%A0",
+      "play": "秉清逼你打不同花色来滚牌，迎奉给标记控场，节奏型。",
+      "playAuto": true
     },
     {
       "name": "孟达",
@@ -1550,7 +1642,9 @@
           "text": "弃牌阶段结束时，若你于此阶段内弃置过至少两张牌且这些牌花色均不相同，你可以弃置一名其他角色的一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%A5%A2%E8%A1%A1"
+      "source": "web https://wiki.biligame.com/msgs/%E7%A5%A2%E8%A1%A1",
+      "play": "狂才开无限出牌但时间很短，手要快，把牌一口气打完。",
+      "playAuto": true
     },
     {
       "name": "糜竺",
@@ -1566,7 +1660,9 @@
           "text": "锁定技，①你的手牌上限+X； ②游戏开始时，你多摸X张牌。（X为你的体力上限）"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%B3%9C%E7%AB%BA"
+      "source": "web https://wiki.biligame.com/msgs/%E7%B3%9C%E7%AB%BA",
+      "play": "巨贾堆手牌上限，资援把 13 点的牌给队友换回血，辅助资源位。",
+      "playAuto": true
     },
     {
       "name": "谋曹操",
@@ -1602,7 +1698,9 @@
           "text": "锁定技，①你的【酒】只能当普通【杀】使用或打出； ②当你受到【酒】【杀】造成的伤害时，此伤害调整为1； ③你的回合内，其他角色不能使用【酒】； ④与你拼点的其他角色拼点牌亮出后，若此牌为【酒】，则此牌的点数视为A。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E9%AB%98%E9%A1%BA"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E9%AB%98%E9%A1%BA",
+      "play": "陷阵专打残血，禁酒让酒的杀更疼，收割型。",
+      "playAuto": true
     },
     {
       "name": "谋黄月英",
@@ -1618,7 +1716,9 @@
           "text": "锁定技，当你使用普通锦囊牌时，你摸一张牌且此牌不计入本回合手牌上限。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E9%BB%84%E6%9C%88%E8%8B%B1"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E9%BB%84%E6%9C%88%E8%8B%B1",
+      "play": "奇才让锦囊无距离，集智每张锦囊摸一张，狂甩锦囊。",
+      "playAuto": true
     },
     {
       "name": "谋黄忠",
@@ -1651,7 +1751,9 @@
           "text": "转换技， 阳：出牌阶段限一次，你可以选择一名你攻击范围内的其他角色并弃置X张与“任” 颜色相同的牌（X为你与其体力值之差且至少为1），然后对其造成1点伤害； 阴：你的回合外，当一名角色使用或打出牌结算结束后，若此牌与“任”类别相同，你可以令一名角色摸一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%8D%A2%E6%A4%8D"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%8D%A2%E6%A4%8D",
+      "play": "明任把牌扣给对手做控制，贞良对带任的角色强拆，控场。",
+      "playAuto": true
     },
     {
       "name": "谋孙策",
@@ -1687,7 +1789,9 @@
           "text": "回合结束时，若你于本回合造成了大于等于X点伤害（X为你的体力值），你可以回复1点体力并复原武将牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%A4%8F%E4%BE%AF%E6%B8%8A"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%A4%8F%E4%BE%AF%E6%B8%8A",
+      "play": "神速跳过判定或摸牌换杀，整辎回复，节奏极快。",
+      "playAuto": true
     },
     {
       "name": "谋张郃",
@@ -1703,7 +1807,9 @@
           "text": "每回合限一次，你可将因“巧变”获得的牌当作任意基本牌使用或打出。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%BC%A0%E9%83%83"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E5%BC%A0%E9%83%83",
+      "play": "巧变弃牌跳阶段换牌，料势把牌当基本牌，调度灵活。",
+      "playAuto": true
     },
     {
       "name": "谋朱然",
@@ -1719,7 +1825,9 @@
           "text": "每名角色限一次，结束阶段，你可以选择一名已受伤的角色并弃置X张牌（X为你上次发动“镇围”时弃置的牌数），令其执行上次“镇围”执行的最后一项，且此后你对除其以外的角色发动“镇围”时，该角色也可以选择弃置牌（视为你弃置的牌）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E6%9C%B1%E7%84%B6"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B0%8B%E6%9C%B1%E7%84%B6",
+      "play": "镇围逼对手跟你比弃牌，合援给受伤角色补牌，消耗战。",
+      "playAuto": true
     },
     {
       "name": "裴秀",
@@ -1769,7 +1877,9 @@
           "text": "锁定技，当你造成或受到伤害时，若你的手牌数为全场唯一最多，此伤害+1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%BA%B4%E4%B9%89"
+      "source": "web https://wiki.biligame.com/msgs/%E9%BA%B4%E4%B9%89",
+      "play": "伏骑贴身杀不可响应，骄恣保证手牌最多再+1 伤害，进攻核心。",
+      "playAuto": true
     },
     {
       "name": "全琮",
@@ -1781,7 +1891,9 @@
           "text": "每回合限一次，当你造成或受到伤害后，你可以选择一项：1.弃置一名手牌数大于你的角色的一张手牌；2.令一名手牌数小于你的角色摸一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%85%A8%E7%90%AE"
+      "source": "web https://wiki.biligame.com/msgs/%E5%85%A8%E7%90%AE",
+      "play": "邀名把造成的伤害换成摸牌或拆牌，稳定收益。",
+      "playAuto": true
     },
     {
       "name": "沙摩柯",
@@ -1814,7 +1926,9 @@
           "text": "觉醒技，准备阶段，若所有存活角色在本局游戏中均受到过伤害，你加2点体力上限并回复1点体力，然后令一名角色获得技能“佐幸”。"
         }
       ],
-      "source": "web"
+      "source": "web",
+      "play": "慧识反复判定堆体力上限，天翊觉醒再加，滚成 10 血怪物，二锅头五粮液看运气。",
+      "playAuto": true
     },
     {
       "name": "神吕布",
@@ -1958,7 +2072,9 @@
           "text": "锁定技，①游戏开始时，你获得2个“毅”标记；②当你造成或者受到伤害后，你获得1个“毅”标记；③你至多拥有4个“毅”标记；④准备阶段，你选择一项，并于结束阶段执行另一项：1.摸X张牌（X为你此时拥有的“毅”标记数）；2.清空“毅”标记。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%99%88%E5%88%B0"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%99%88%E5%88%B0",
+      "play": "往烈挑一张关键杀或锦囊，无距离且不可响应，弘毅攒标记强化。",
+      "playAuto": true
     },
     {
       "name": "势陈群",
@@ -1974,7 +2090,9 @@
           "text": "当一名角色使用牌时，若上一张牌的使用者为你，你可以执行一项：【1】令其摸一张牌；【2】令其弃置一张牌。若如此做，本回合下一张牌被使用时，你令使用者额外执行另一项。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%99%88%E7%BE%A4"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%99%88%E7%BE%A4",
+      "play": "定品给队友额外结算，法恩连牌摸牌，辅助节奏位。",
+      "playAuto": true
     },
     {
       "name": "势邓艾",
@@ -1994,7 +2112,9 @@
           "text": "一名角色的回合结束时，若场上存在本回合你使用过牌指定为目标的其他角色，你可以弃置当前回合角色的一张牌，然后选择其中任意名本回合成为过你牌目标的角色，你视为使用一张指定这些角色为目标且无距离限制的【顺手牵羊】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%82%93%E8%89%BE"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%82%93%E8%89%BE",
+      "play": "攒蓄力点，凿险从弃牌堆回牌，急袭回合外偷牌，后期强。",
+      "playAuto": true
     },
     {
       "name": "势贺齐",
@@ -2010,7 +2130,9 @@
           "text": "①有牌进入你的判定区或者装备区后，你可以将一名角色的至多X张手牌标记为“应机”牌（X为你与此牌使用者的判定区和装备区牌数的数量之和）。②摸牌阶段，你额外摸两张牌且标记为“应机”牌。【“应机”牌：每名角色的回合结束后，所有角色将其手牌中的“应机”牌置入弃牌堆】"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E8%B4%BA%E9%BD%90"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E8%B4%BA%E9%BD%90",
+      "play": "绮胄把对手手牌标成应机牌，闪袭当决斗打出去，控手牌。",
+      "playAuto": true
     },
     {
       "name": "势孙綝",
@@ -2056,7 +2178,9 @@
           "text": "出牌阶段结束时，你可以选择一张手牌，弃置与其花色相同的所有手牌，然后获得并使用牌堆中一张与其花色相同的装备牌。若你弃置的牌数大于等于你装备区里的牌数，你选择一项：1.摸两张牌；2.回复1点体力；3.获得1点“护甲”"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E5%AD%99%E9%9F%B6"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E5%AD%99%E9%9F%B6",
+      "play": "敢决把装备当杀（不计次数、无距离），筑墼弃同花色换牌，装备流进攻。",
+      "playAuto": true
     },
     {
       "name": "势太史慈",
@@ -2104,7 +2228,9 @@
           "text": "使命技，游戏开始时，你获得“狂骨”。成功：当你杀死一名角色后，你令“狂骨”增加新的描述“背水：弃置一张牌，然后你此阶段内使用【杀】的次数+1”，然后若你于此阶段内：使用的牌数小于因“壮誓”弃置的牌数，你摸一张牌；使用的牌数小于因“壮誓”失去的体力数，你回复1点体力（若你未受伤则改为摸一张牌）。失败：当你进入濒死状态，或者当你于出牌阶段开始时未执行“壮誓”，则你失去“壮誓”并获得“困奋”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%AD%8F%E5%BB%B6"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E9%AD%8F%E5%BB%B6",
+      "play": "壮誓弃牌或失血换一波无距离的杀，饮战残血加伤，疯狂出杀。",
+      "playAuto": true
     },
     {
       "name": "势夏侯尚",
@@ -2116,7 +2242,9 @@
           "text": "准备阶段，你可以选择任意项：1.弃置一名角色至多两张牌，然后若其手牌数小于等于你，你跳过摸牌阶段；2.对一名角色造成1点火焰伤害，然后若其体力值小于等于你，你跳过出牌阶段。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E5%A4%8F%E4%BE%AF%E5%B0%9A"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E5%A4%8F%E4%BE%AF%E5%B0%9A",
+      "play": "探锋在准备阶段拆对手牌并控手牌数，压制型。",
+      "playAuto": true
     },
     {
       "name": "势辛宪英",
@@ -2132,7 +2260,9 @@
           "text": "当你受到伤害后，你可以选择一名角色，若你与其阵营：【相同】你与其各摸一张牌；【不同】你弃置你与其各一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E8%BE%9B%E5%AE%AA%E8%8B%B1"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8A%BF%E8%BE%9B%E5%AE%AA%E8%8B%B1",
+      "play": "诫节让对手看你牌换收益，清识受伤后补牌，辅助。",
+      "playAuto": true
     },
     {
       "name": "势周瑜",
@@ -2168,7 +2298,9 @@
           "text": "锁定技，你使用牌结算结束后，若此牌与上一张被使用的牌：类别相同，你获得牌堆顶的一张牌；花色相同，你获得牌堆底的一张牌。乘势：若牌名也相同，你获得或升级技能 “枯白”。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E4%B9%A6%E5%BC%A0%E8%8A%9D"
+      "source": "web https://wiki.biligame.com/msgs/%E4%B9%A6%E5%BC%A0%E8%8A%9D",
+      "play": "势举靠同类牌连打滚牌，注意牌序。",
+      "playAuto": true
     },
     {
       "name": "司马师",
@@ -2188,7 +2320,9 @@
           "text": "觉醒技，准备阶段，若你对至少两名角色发动过“景略”，且“败移”已发动，你减1点体力上限，然后你令一名角色获得由你选择的一个主公技（三个主公技选择其中一个）并获得专属的交互表情。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8F%B8%E9%A9%AC%E5%B8%88"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8F%B8%E9%A9%AC%E5%B8%88",
+      "play": "景略看手牌并塞死士牌，败移换座次抢先手，觉醒后很强。",
+      "playAuto": true
     },
     {
       "name": "司马昭",
@@ -2246,7 +2380,9 @@
           "text": "当你于回合内使用牌时，若你的手牌数：大于X，你可以令此牌不能被响应；等于X，你可以对一名其他角色造成1点伤害；小于X，你可以摸两张牌且本回合此技能失效（X为你装备区里的牌数，至少为1）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E5%AD%99%E7%B6%9D"
+      "source": "web https://wiki.biligame.com/sgs/%E5%AD%99%E7%B6%9D",
+      "play": "自固抢装备，作威按手牌数决定能不能响应，控场压制。",
+      "playAuto": true
     },
     {
       "name": "孙寒华",
@@ -2266,7 +2402,9 @@
           "text": "【1级】当你成为其他角色使用【杀】的目标时，你摸一张牌。 【2级】当你成为其他角色使用【杀】的目标时，你摸一张牌；然后你进行一次判定，若结果为♠️，取消之。 【3级】当你成为其他角色使用【杀】的目标时，你摸一张牌；除非使用者弃置一张牌，否则取消之。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E5%AF%92%E5%8D%8E"
+      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E5%AF%92%E5%8D%8E",
+      "play": "冲虚攒分升级妙剑和莲华，越打越强，慢热后期位。",
+      "playAuto": true
     },
     {
       "name": "孙坚",
@@ -2278,7 +2416,9 @@
           "text": "准备阶段，若你已受伤，你可以选择一名其他角色并选择一项：1.令其摸X张牌，然后其弃置一张牌；2.令其摸一张牌，然后其弃置X张牌。（X为你已损失的体力值）"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E5%9D%9A"
+      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E5%9D%9A",
+      "play": "英魂受伤后给队友摸牌或削对手，血少时收益最高。",
+      "playAuto": true
     },
     {
       "name": "孙鲁班",
@@ -2294,7 +2434,9 @@
           "text": "当你受到男性角色造成的伤害时，你可以弃置一张装备牌，令此伤害-1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E9%B2%81%E7%8F%AD"
+      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E9%B2%81%E7%8F%AD",
+      "play": "谮毁让对手互相伤害，骄矜挡男性角色的伤害，搅局型。",
+      "playAuto": true
     },
     {
       "name": "孙鲁育",
@@ -2310,7 +2452,9 @@
           "text": "其他角色的出牌阶段开始时，若你不在其攻击范围内，你可以令该角色本阶段视为拥有技能“止息”，然后你本回合视为在其攻击范围内。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E9%B2%81%E8%82%B2"
+      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E9%B2%81%E8%82%B2",
+      "play": "穆穆拆场上装备（自己也能拿），魅步给对手塞废技能。",
+      "playAuto": true
     },
     {
       "name": "孙茹",
@@ -2326,7 +2470,9 @@
           "text": "锁定技，当你受到火焰伤害时，防止之。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E8%8C%B9"
+      "source": "web https://wiki.biligame.com/msgs/%E5%AD%99%E8%8C%B9",
+      "play": "影箭每回合白嫖一张远程杀，释衅免火焰伤害，稳健输出。",
+      "playAuto": true
     },
     {
       "name": "王朗",
@@ -2342,7 +2488,9 @@
           "text": "锁定技，当你发动“鼓舌”拼点的牌亮出后，若点数：小于X，你可以令此牌的点数+X；等于X，本阶段你发动“鼓舌”的次数上限+1（X为你的“饶舌”标记数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%8E%8B%E6%9C%97"
+      "source": "web https://wiki.biligame.com/msgs/%E7%8E%8B%E6%9C%97",
+      "play": "鼓舌一次跟三个人拼点，激词改点数保赢，控场消耗。",
+      "playAuto": true
     },
     {
       "name": "王元姬",
@@ -2358,7 +2506,9 @@
           "text": "锁定技，一名角色的结束阶段，若X不大于你的体力值，你摸X张牌（X为你本回合不因使用装备牌而失去过的牌数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%8E%8B%E5%85%83%E5%A7%AC"
+      "source": "web https://wiki.biligame.com/msgs/%E7%8E%8B%E5%85%83%E5%A7%AC",
+      "play": "按装备颜色切换谦冲带来的技能，尚俭结束阶段补牌，运营型。",
+      "playAuto": true
     },
     {
       "name": "文鸯",
@@ -2403,7 +2553,9 @@
           "text": "你可以将一张黑色手牌当【无懈可击】使用。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%8D%A7%E9%BE%99%E8%AF%B8%E8%91%9B"
+      "source": "web https://wiki.biligame.com/msgs/%E5%8D%A7%E9%BE%99%E8%AF%B8%E8%91%9B",
+      "play": "八阵自带八卦保命，火计红牌打人，看破黑牌当无懈拦截，全能。",
+      "playAuto": true
     },
     {
       "name": "吴班",
@@ -2415,7 +2567,9 @@
           "text": "锁定技，①你使用【杀】无距离限制且你于出牌阶段内使用【杀】的次数+1； ②你于出牌阶段内使用的第一张【杀】不可响应，第二张【杀】对目标角色造成的伤害+1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E7%8F%AD"
+      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E7%8F%AD",
+      "play": "进讨让杀无距离且次数+1，进攻节奏很快。",
+      "playAuto": true
     },
     {
       "name": "吴国太",
@@ -2431,7 +2585,9 @@
           "text": "当一名角色进入濒死状态时，你可以展示该角色的一张手牌，然后若此牌不为基本牌，其弃置此牌并回复1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E5%9B%BD%E5%A4%AA"
+      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E5%9B%BD%E5%A4%AA",
+      "play": "甘露给队友换好装备，补益展示手牌救人，辅助。",
+      "playAuto": true
     },
     {
       "name": "吴景",
@@ -2451,7 +2607,9 @@
           "text": "出牌阶段限一次，你可以将一张装备牌当【调虎离山】使用，然后若你所属的势力因此形成队列，你摸X张牌（X为此队列中的角色数）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E6%99%AF"
+      "source": "web https://wiki.biligame.com/msgs/%E5%90%B4%E6%99%AF",
+      "play": "合击对刚杀和决斗，流兵让首杀变红桃方块配合，调归控距离。",
+      "playAuto": true
     },
     {
       "name": "兀突骨",
@@ -2467,7 +2625,9 @@
           "text": "当你使用【南蛮入侵】或【万箭齐发】指定目标后，若你的体力值小于游戏轮数，你可以令此牌造成的伤害+1。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E5%85%80%E7%AA%81%E9%AA%A8"
+      "source": "web https://wiki.biligame.com/sgs/%E5%85%80%E7%AA%81%E9%AA%A8",
+      "play": "15 血硬抗，但燃殇吃火焰会疯狂掉上限，靠悍勇吃南蛮万箭打群体。",
+      "playAuto": true
     },
     {
       "name": "夏侯楙",
@@ -2483,7 +2643,9 @@
           "text": "锁定技，当你使用【伤害类卡牌】指定目标后，你弃置你与所有目标角色点数最大的手牌；然后若你因此弃置了点数小于此牌的牌，则此牌对所有目标额外结算一次。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E6%A5%99"
+      "source": "web https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E6%A5%99",
+      "play": "统围重铸基本牌换牌，蹙国弃掉双方最大的点数，调度型。",
+      "playAuto": true
     },
     {
       "name": "夏侯氏",
@@ -2499,7 +2661,9 @@
           "text": "①出牌阶段，你可以重铸【杀】； ②出牌阶段结束时，若你本阶段重铸过至少两张【杀】，你可以令一名男性角色摸两张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E6%B0%8F"
+      "source": "web https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E6%B0%8F",
+      "play": "燕语重铸杀换牌，樵拾配合队友一起摸牌，过牌辅助。",
+      "playAuto": true
     },
     {
       "name": "星王朗",
@@ -2528,7 +2692,9 @@
           "text": "出牌阶段每项各限一次，你可以选择一项：1.将手牌摸至体力上限，然后本阶段不能对其他角色使用牌；2.交给一名其他角色X张手牌（X为你的手牌数减体力值）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%98%9F%E5%BE%90%E6%99%83"
+      "source": "web https://wiki.biligame.com/msgs/%E6%98%9F%E5%BE%90%E6%99%83",
+      "play": "治严把手牌补到体力上限，牌多压人。",
+      "playAuto": true
     },
     {
       "name": "徐氏",
@@ -2544,7 +2710,9 @@
           "text": "一名男性角色的结束阶段，若牌堆剩余牌数不大于你体力值的十倍，你可以对其依次使用牌堆中所有的【杀】（至多为游戏角色数），然后洗牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BE%90%E6%B0%8F"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BE%90%E6%B0%8F",
+      "play": "问卦收全场的牌再分配，伏诛对男性连续杀，控场加爆发。",
+      "playAuto": true
     },
     {
       "name": "许攸",
@@ -2564,7 +2732,9 @@
           "text": "锁定技，当你摸牌时，改为从牌堆底摸牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E8%AE%B8%E6%94%B8"
+      "source": "web https://wiki.biligame.com/sgs/%E8%AE%B8%E6%94%B8",
+      "play": "成略阴阳切换调手牌，恃才把牌放回牌堆顶，寸目从牌堆底摸，节奏精细。",
+      "playAuto": true
     },
     {
       "name": "荀攸",
@@ -2580,7 +2750,9 @@
           "text": "当你受到伤害后，你可以摸一张牌，并展示所有手牌。若你的手牌颜色均相同，伤害来源弃置一张手牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%8D%80%E6%94%B8"
+      "source": "web https://wiki.biligame.com/msgs/%E8%8D%80%E6%94%B8",
+      "play": "奇策把整手牌变成任意锦囊（万箭、南蛮、无中），关键时刻翻盘。",
+      "playAuto": true
     },
     {
       "name": "荀彧",
@@ -2596,7 +2768,9 @@
           "text": "当你受到1点伤害后，你可以令一名角色将手牌摸至体力上限（至多摸至五张）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%8D%80%E5%BD%A7"
+      "source": "web https://wiki.biligame.com/msgs/%E8%8D%80%E5%BD%A7",
+      "play": "驱虎拼点让对手互砍，节命受伤就给队友补牌，辅助核心。",
+      "playAuto": true
     },
     {
       "name": "严颜",
@@ -2608,7 +2782,9 @@
           "text": "转换技， 阳：当你成为其他角色使用【杀】的目标后，你可以与其各摸一张牌，然后其本回合不能再对你使用牌； 阴：当你使用【杀】指定一名角色为目标后，你可以获得其一张牌，然后你本回合不能再对其使用牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/sgs/%E4%B8%A5%E9%A2%9C"
+      "source": "web https://wiki.biligame.com/sgs/%E4%B8%A5%E9%A2%9C",
+      "play": "拒战阳面给摸牌、阴面反制杀，防守反击。",
+      "playAuto": true
     },
     {
       "name": "羊祜",
@@ -2624,7 +2800,9 @@
           "text": "限定技，出牌阶段，你可以选择一名装备区里有空置装备栏的角色，令其每个空置的装备栏随机获得并使用一张装备牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E7%BE%8A%E7%A5%9C"
+      "source": "web https://wiki.biligame.com/msgs/%E7%BE%8A%E7%A5%9C",
+      "play": "明伐控对手下回合的出牌，戎备给队友补装备栏，辅助。",
+      "playAuto": true
     },
     {
       "name": "杨仪",
@@ -2640,7 +2818,9 @@
           "text": "出牌阶段开始时，你可以弃置两张牌并选择一名其他角色，然后你声明一种基本牌或普通锦囊牌的牌名。若如此做，直到你的下个回合开始或你死亡时，你与其均不能使用、打出或弃置此牌名的手牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E6%9D%A8%E4%BB%AA"
+      "source": "web https://wiki.biligame.com/msgs/%E6%9D%A8%E4%BB%AA",
+      "play": "度断重铸换牌并限制对手，共损声明牌名封牌，控场。",
+      "playAuto": true
     },
     {
       "name": "友徐庶",
@@ -2677,7 +2857,9 @@
           "text": "当你的手牌数小于X时，你可以将手牌摸至X张（X为你已损失的体力值）。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%98%A5%E5%8D%8E"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%98%A5%E5%8D%8E",
+      "play": "绝情把伤害变成失去体力，无视桃和防具，专治回血；伤逝受伤补牌。",
+      "playAuto": true
     },
     {
       "name": "张既",
@@ -2693,7 +2875,9 @@
           "text": "锁定技，其他角色的结束阶段，若其本回合未对你造成过伤害，你将牌堆顶的一张牌置于你的武将牌上，称为“蓄”（至多五张）。当你造成或者受到伤害后，你任意分配所有“蓄”，然后若当前回合角色未因此获得牌，你失去1点体力。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%97%A2"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%97%A2",
+      "play": "定镇让近位角色做选择，攸业偷牌，控场。",
+      "playAuto": true
     },
     {
       "name": "张济",
@@ -2724,7 +2908,9 @@
           "text": "主公技，其他群势力角色的出牌阶段限一次，该角色可以交给你一张【闪】或【闪电】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E8%A7%92"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E8%A7%92",
+      "play": "留闪，被砍时雷击判定出黑桃就是 2 点，鬼道还能改判定，爆发型。",
+      "playAuto": true
     },
     {
       "name": "张梁",
@@ -2740,7 +2926,9 @@
           "text": "结束阶段，若你的武将牌上有“方”，你可以弃置一张牌，然后你可以移去任意张点数之和与弃置的牌为36的“方”。若如此做，你对一名其他角色造成3点雷电伤害。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%A2%81"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%A2%81",
+      "play": "集军攒方，方统把方转成伤害或资源，慢热。",
+      "playAuto": true
     },
     {
       "name": "张鲁",
@@ -2763,7 +2951,9 @@
           "text": "当你需要使用一张基本牌或普通锦囊牌时，若没有角色处于濒死状态，你可以将一张牌当任意一张基本牌或普通锦囊牌使用（每种牌名限一次），然后此牌结算结束后令一名其他角色选择一项：1.交给你一张与“滔乱”声明的牌类别不同的牌；2.令你失去1点体力且本回合“滔乱”失效。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E8%AE%A9"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E8%AE%A9",
+      "play": "滔乱把任意牌变成当前最需要的那张，万能型，随局面应变。",
+      "playAuto": true
     },
     {
       "name": "张星彩",
@@ -2779,7 +2969,9 @@
           "text": "出牌阶段限一次，你可以进行一次判定，然后本阶段，你使用：点数小于判定结果的【杀】无距离限制，点数大于判定结果的【杀】不计入次数。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%98%9F%E5%BD%A9"
+      "source": "web https://wiki.biligame.com/msgs/%E5%BC%A0%E6%98%9F%E5%BD%A9",
+      "play": "枪舞判定决定杀的点数，甚贤在回合外摸牌，运气型输出。",
+      "playAuto": true
     },
     {
       "name": "赵襄",
@@ -2803,7 +2995,9 @@
           "text": "游戏开始时，你将【银月枪】置入装备区；当你发动“扶汉”后，你从牌堆、弃牌堆或者场上获得【银月枪】。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%B5%B5%E8%A5%84"
+      "source": "web https://wiki.biligame.com/msgs/%E8%B5%B5%E8%A5%84",
+      "play": "芳魂攒梅影，扶汉用蜀将牌强化，鹊拾直接给银月枪，成长型。",
+      "playAuto": true
     },
     {
       "name": "钟繇",
@@ -2819,7 +3013,9 @@
           "text": "当其他角色于其出牌阶段内使用♠️牌指定目标后，若你或者目标角色于此阶段内没有受到过伤害，你可以令其中一名目标角色摸一张牌。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E9%92%9F%E7%B9%87"
+      "source": "web https://wiki.biligame.com/msgs/%E9%92%9F%E7%B9%87",
+      "play": "活墨把黑牌放牌堆顶当桃或杀，佐定黑桃牌触发，稳定辅助。",
+      "playAuto": true
     },
     {
       "name": "周处",
@@ -2835,7 +3031,9 @@
           "text": "使命技，出牌阶段限一次，你可以摸一张牌，并与一名角色拼点（此次拼点牌点数+X，X为4-你装备区的牌数），若你赢，你观看其手牌，然后从牌堆或弃牌堆中获得其拥有的牌的类型各一张；当你于此阶段内对其造成伤害后，你将牌堆或弃牌堆中的一张空置装备栏对应类型的装备牌置入你的空置装备栏。成功：当一张装备牌进入你的装备区后，若你的装备区里的牌数不小于3，你将体力值回复至体力上限，然后获得技能“彰名”，失去技能“乡害”。失败：若你于“除害”的拼点中没赢且本次拼点的点数不大于6，使命失败。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E5%91%A8%E5%A4%84"
+      "source": "web https://wiki.biligame.com/msgs/%E5%91%A8%E5%A4%84",
+      "play": "乡害让全场手牌上限-1，除害拼点打人，压制型。",
+      "playAuto": true
     },
     {
       "name": "诸葛果",
@@ -2851,7 +3049,9 @@
           "text": "锁定技，你的非基本牌不计入你的手牌上限。结束阶段，若你的手牌数大于体力值，你观看牌堆顶的X张牌（X为你的手牌类别数），将其中任意数量的牌置于牌堆顶，然后将其余的牌置于牌堆底。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E6%9E%9C"
+      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E6%9E%9C",
+      "play": "祈禳靠装装备反复拿锦囊，羽化让非基本牌不计上限，锦囊流。",
+      "playAuto": true
     },
     {
       "name": "诸葛恪",
@@ -2867,7 +3067,9 @@
           "text": "出牌阶段，你可以选择你攻击范围内的一名其他角色并弃置X张牌（X为该角色的体力值），对其造成1点伤害。若其因此进入濒死状态，此次濒死结算结束后，你失去1点体力且你本回合不能再发动此技能。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E6%81%AA"
+      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E6%81%AA",
+      "play": "傲才回合外用牌堆顶补杀闪，黩武弃牌直接掉血，进攻型。",
+      "playAuto": true
     },
     {
       "name": "诸葛瞻",
@@ -2883,7 +3085,9 @@
           "text": "锁定技，当你每回合第一次成为【杀】或【决斗】的目标后，若你的手牌数不大于使用者，此牌对你无效。"
         }
       ],
-      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E7%9E%BB"
+      "source": "web https://wiki.biligame.com/msgs/%E8%AF%B8%E8%91%9B%E7%9E%BB",
+      "play": "罪论结束阶段摸牌补资源，父荫挡每回合第一刀，稳健。",
+      "playAuto": true
     },
     {
       "name": "SP清河公主",
