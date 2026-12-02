@@ -1,6 +1,6 @@
 ﻿{
   "name": "cortico-world-gamebuddy",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "module",
   "description": "三国杀陪玩搭子：读屏看局、按规则给打法、本地武将库与黑话库、边播边记弹幕新词。A Sanguosha play-along companion for Cortico World. 有问题也可以私信 @B站 青衫弈客。",
   "license": "AGPL-3.0-or-later",
